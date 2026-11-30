@@ -1,2 +1,8 @@
 [build.processing.html]
   pretty_urls = false
+
+[[headers]]
+  for = "/gbp/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    X-Robots-Tag = "noindex"
