@@ -1031,7 +1031,7 @@ el.querySelector('.fs-close').addEventListener('click',function(){el.hidden=true
     <div>
       <p class="eyebrow">İletişime Geçin</p>
       <h2 style="margin-top:10px; font-size:26px;">Ön görüşme talebinizi iletin.</h2>
-      <form id="contactForm" name="iletisim" method="POST" data-netlify="true" data-netlify-recaptcha="true" netlify-honeypot="bot-field" style="margin-top:28px;">
+      <form id="contactForm" name="iletisim" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="margin-top:28px;">
         <input type="hidden" name="form-name" value="iletisim">
         <input type="hidden" name="subject" id="formSubject" value="Yeni İletişim Talebi">
         <p style="position:absolute; left:-9999px;">
@@ -1067,7 +1067,6 @@ el.querySelector('.fs-close').addEventListener('click',function(){el.hidden=true
           <label for="mesaj">Kısaca konunuz</label>
           <textarea id="mesaj" name="mesaj" placeholder="Talebinizi kısaca özetleyin"></textarea>
         </div>
-        <div data-netlify-recaptcha="true" style="margin:6px 0 16px;"></div>
         <button class="btn btn-primary" type="submit">Talebi Gönder</button>
         <p id="formStatus" style="margin-top:14px; font-size:14px; display:none;"></p>
       </form>
