@@ -24,9 +24,9 @@
 <meta name="twitter:title" content="Denizli Avukat | Korkmaz Hukuk Bürosu – Av. Berkay Korkmaz">
 <meta name="twitter:description" content="Korkmaz Hukuk Bürosu Denizli&#x27;de icra, aile, iş, gayrimenkul ve ceza hukukunda dava takibi yapar ve hukuki danışmanlık verir.">
 <meta name="twitter:image" content="https://avkorkmaz.com/favicon-512.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/Newsreader-latin-f0c28d.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/WorkSans-latin-d745e1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
 
 <script type="application/ld+json">
 {
@@ -350,6 +350,8 @@
   .tevkil-inner .btn{flex:none;}
   @media (max-width:720px){ .tevkil-inner{flex-direction:column; align-items:flex-start;} }
   .articles-grid.is-limited .article-card.is-hidden{display:none;}
+  #makaleler .articles-grid:not(.js-open) .article-card:nth-child(n+7){display:none;}
+  @media(max-width:860px){#makaleler .articles-grid:not(.js-open) .article-card:nth-child(n+5){display:none;}}
   .articles-more{display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin-top:36px;}
   .articles-more[hidden]{display:none;}
   .article-card{border-top:1px solid var(--paper-line); padding-top:20px;}
@@ -926,7 +928,7 @@ el.querySelector('.fs-close').addEventListener('click',function(){el.hidden=true
         <a class="readmore" href="maasimi-odemeyen-isveren-ne-yapabilirim.html">Devamını Oku →</a>
       </article>
     </div>
-    <div class="articles-more" id="artMoreHome" hidden>
+    <div class="articles-more" id="artMoreHome">
       <button type="button" class="btn btn-outline" aria-controls="artGridHome">Devamını gör</button>
       <a class="btn btn-outline" href="makaleler.html">Tüm makaleler ve arama</a>
     </div>
@@ -948,7 +950,7 @@ el.querySelector('.fs-close').addEventListener('click',function(){el.hidden=true
     box.hidden=false;
   }
   btn.addEventListener('click',function(){
-    var first=shown; shown+=step(); render();
+    grid.classList.add('js-open'); var first=shown; shown+=step(); render();
     var t=cards[first]; if(t){ var l=t.querySelector('a'); if(l) l.focus({preventScroll:true}); }
   });
   render();
