@@ -1,0 +1,36 @@
+/* Ortak tasarım katmanı (Ara 2026): beyaz–kemik tek tema, siyah vurgu, sakin etiketler */
+:root:root{--paper:#FFFFFF; --paper-high:#F3EFE8; --paper-line:#E6E0D6; --ink:#1F1D1A; --ink-soft:#35322D; --bronze:#1F1D1A; --bronze-deep:#1F1D1A; --text:#1F1D1A; --text-muted:#5F5A53; --focus:#1F1D1A;}
+h1,h2,h3{font-weight:500;}
+.eyebrow,.stat-label,.info-row .label,.area-card .mark,.area-card .tag,.chip,.meta,.lbl,.toc-baslik,.footer-grid .rail-h,.footer-grid h4,.rail-h{font-family:"Work Sans",ui-sans-serif,system-ui,sans-serif !important; text-transform:none !important; letter-spacing:.01em !important;}
+.eyebrow,.stat-label,.info-row .label{color:var(--text-muted) !important;}
+.wordmark span{color:inherit !important;}
+.btn-primary{background:var(--ink) !important; color:#fff !important; border-color:var(--ink) !important;}
+.btn-primary:hover{background:var(--ink-soft) !important; border-color:var(--ink-soft) !important;}
+.btn-wa{background:transparent !important; color:var(--text) !important; border-color:var(--paper-line) !important;}
+.btn{transition:background-color .16s ease, border-color .16s ease, color .16s ease;}
+.wa-float,.wa-fab,.call-fab{background:var(--ink) !important; color:#fff !important;}
+.wa-float:hover,.wa-fab:hover,.call-fab:hover{background:var(--ink-soft) !important; transform:none !important;}
+.fraud-strip{background:var(--paper-high) !important; color:var(--text) !important; border-bottom:1px solid var(--paper-line);}
+.fraud-strip a,.fraud-strip .fs-more,.fraud-strip .fs-close{color:var(--text) !important;}
+.topbar,.langbar{background:var(--paper-high) !important; border-bottom:1px solid var(--paper-line);}
+.topbar a,.topbar span,.langbar a,.langbar span{color:var(--text-muted) !important;}
+.lang-sw a[aria-current="page"]{background:var(--ink) !important; color:#fff !important;}
+#cookieBanner{border-top-color:transparent !important;}
+#cookieAccept{background:#fff !important; color:var(--ink) !important;}
+#cookieReject{border-color:rgba(255,255,255,.3) !important;}
+.tevkil-band .btn-primary{background:#fff !important; color:var(--ink) !important; border-color:#fff !important;}
+.tevkil-band .eyebrow{color:var(--text-on-ink-muted) !important;}
+.local{background:var(--paper-high); color:var(--text); border-block:1px solid var(--paper-line);}
+.local .section-head h2,.local-item h3{color:var(--text);}
+.local .section-head p,.local-item p{color:var(--text-muted);}
+.stat-num{color:var(--text) !important;}
+.area-card:hover{transform:none;} .area-card::before{display:none;} .area-card:hover h3{color:var(--text);}
+.prose a{text-decoration:underline; text-underline-offset:2px;}
+/* Koyu zeminlerde vurgu artık beyaz (bronz = siyah olduğu için) */
+.footer-word span{color:inherit !important;}
+footer a:hover,.footer-grid a:hover{color:#fff !important;}
+.side-rail .cta-box a.btn{background:#fff !important; color:var(--ink) !important;}
+.side-rail .cta-box a.btn:hover{background:var(--paper-high) !important;}
+.kt-calc button,.nl-row button,.art-more button:hover{color:#fff !important;}
+#cookieBanner a{color:#fff !important;}
+.credentials dt,.about-photo figcaption span,.principle .num{font-family:"Work Sans",ui-sans-serif,system-ui,sans-serif !important; text-transform:none !important; letter-spacing:.01em !important; color:var(--text-muted) !important;}
