@@ -2,18 +2,29 @@
 shortcut: copies head/header/footer from en/divorce-in-turkey-for-foreigners.html; rerun after template changes."""
 import re, json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-TPL = (ROOT / 'en/divorce-in-turkey-for-foreigners.html').read_text(encoding='utf-8')
+TEMPLATES = {'en': 'en/divorce-in-turkey-for-foreigners.html', 'ru': 'ru/razvod-v-turtsii.html'}
+# language versions of each page, for hreflang (x-default = en)
+VERSIONS = {
+    'guide': {'en': 'en/buying-property-in-turkey.html', 'ru': 'ru/pokupka-nedvizhimosti-v-turtsii.html'},
+    'calc': {'en': 'en/property-cost-calculator.html', 'ru': 'ru/kalkulyator-pokupki-nedvizhimosti.html'},
+}
 
-def page(slug, title, desc, ldjson, article, extra_css='', extra_js=''):
-    t = TPL
+def page(slug, title, desc, ldjson, article, extra_css='', extra_js='', lang='en', group=None):
+    tpl_path = TEMPLATES[lang]
+    t = (ROOT / tpl_path).read_text(encoding='utf-8')
     url = f'https://avkorkmaz.com/{slug}'
     assert len(title) <= 65 and len(desc) <= 160, (len(title), len(desc))
     t = re.sub(r'<title>.*?</title>', f'<title>{title}</title>', t, count=1)
     t = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + desc, t, count=1)
     t = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + title, t, count=1)
     t = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + desc, t, count=1)
-    t = t.replace('https://avkorkmaz.com/en/divorce-in-turkey-for-foreigners.html', url)
-    t = re.sub(r'<link rel="alternate" hreflang="ru"[^>]*>\n', '', t)
+    t = t.replace('https://avkorkmaz.com/' + tpl_path, url)
+    t = re.sub(r'<link rel="alternate" hreflang="[^"]+"[^>]*>\n', '', t)
+    if group:
+        v = VERSIONS[group]
+        alts = ''.join(f'<link rel="alternate" hreflang="{l}" href="https://avkorkmaz.com/{u}">\n' for l, u in v.items())
+        alts += f'<link rel="alternate" hreflang="x-default" href="https://avkorkmaz.com/{v["en"]}">\n'
+        t = t.replace('<link rel="canonical"', alts + '<link rel="canonical"', 1)
     # replace all JSON-LD blocks with the page's own
     blocks = re.findall(r'<script type="application/ld\+json">.*?</script>\n?', t, flags=re.S)
     first = t.index(blocks[0])

@@ -137,6 +137,7 @@ ARTICLE = f'''  <div class="wrap article-head">
 CSS = '.calc-steps li{margin-bottom:10px;} .disclaimer{font-size:14px;}'
 
 PAGE = dict(
+    group='guide',
     slug=SLUG,
     title='Buying Property in Turkey as a Foreigner: Legal Guide',
     desc='Who can buy, restricted areas, title deed fees, the transfer process, documents, and the rules for citizenship and residence permits when buying in Turkey.',

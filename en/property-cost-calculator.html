@@ -9,9 +9,10 @@
 <title>Turkey Property Purchase Cost Calculator for Foreigners</title>
 <meta name="description" content="Estimate title deed fees and official costs of buying property in Turkey, check citizenship and residence permit conditions, and get a document checklist.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="canonical" href="https://avkorkmaz.com/en/property-cost-calculator.html">
 <link rel="alternate" hreflang="en" href="https://avkorkmaz.com/en/property-cost-calculator.html">
+<link rel="alternate" hreflang="ru" href="https://avkorkmaz.com/ru/kalkulyator-pokupki-nedvizhimosti.html">
 <link rel="alternate" hreflang="x-default" href="https://avkorkmaz.com/en/property-cost-calculator.html">
+<link rel="canonical" href="https://avkorkmaz.com/en/property-cost-calculator.html">
 <meta property="og:site_name" content="Korkmaz Hukuk Bürosu">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://avkorkmaz.com/favicon-512.png">
@@ -439,20 +440,23 @@ document.querySelectorAll('.navlinks a').forEach(function(a){a.addEventListener(
 })();
 </script>
 <script>
+window.CALC_UI={"locale": "en-US", "noFee": "No fee", "variable": "Variable", "varies": "Varies", "total1": "Estimated fixed costs: ", "total2": " (about ", "total3": "), plus the items marked \"varies\".", "atLeast": ": at least ", "yourPrice": ". Your price is about ", "meets": ", which meets this amount.", "below": ", which is below this amount.", "minInvestment": "Minimum investment", "minValue": "Minimum property value", "noSale1": "The property may not be sold for ", "noSale2": " years (annotation in the land register).", "noExtra": "No additional conditions apply beyond the general rules below.", "prov1": "Province selected: ", "prov2": ". Whether a specific parcel lies in a restricted zone is checked by the Land Registry for that parcel."};
 
 (function(){
+  var U=window.CALC_UI, LANG=document.documentElement.lang||'en';
+  function merge(a,b){for(var k in b){if(b[k]&&typeof b[k]==='object'&&a[k]&&typeof a[k]==='object')merge(a[k],b[k]);else a[k]=b[k];}}
   var ISO='AF AL DZ AD AO AG AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BA BW BR BN BG BF BI CV KH CM CA CF TD CL CN CO KM CG CD CR CI HR CU CY CZ DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GA GM GE DE GH GR GD GT GN GW GY HT HN HU IS IN ID IR IQ IE IL IT JM JP JO KZ KE KI XK KW KG LA LV LB LS LR LY LI LT LU MG MW MY MV ML MT MH MR MU MX FM MD MC MN ME MA MZ MM NA NR NP NL NZ NI NE NG KP MK NO OM PK PW PS PA PG PY PE PH PL PT QA RO RU RW KN LC VC WS SM ST SA SN RS SC SL SG SK SI SB SO ZA KR SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TM TV UG UA AE GB US UY UZ VU VA VE VN YE ZM ZW'.split(' ');
   var PROV='Adana Adıyaman Afyonkarahisar Ağrı Aksaray Amasya Ankara Antalya Ardahan Artvin Aydın Balıkesir Bartın Batman Bayburt Bilecik Bingöl Bitlis Bolu Burdur Bursa Çanakkale Çankırı Çorum Denizli Diyarbakır Düzce Edirne Elazığ Erzincan Erzurum Eskişehir Gaziantep Giresun Gümüşhane Hakkari Hatay Iğdır Isparta İstanbul İzmir Kahramanmaraş Karabük Karaman Kars Kastamonu Kayseri Kilis Kırıkkale Kırklareli Kırşehir Kocaeli Konya Kütahya Malatya Manisa Mardin Mersin Muğla Muş Nevşehir Niğde Ordu Osmaniye Rize Sakarya Samsun Şanlıurfa Siirt Sinop Şırnak Sivas Tekirdağ Tokat Trabzon Tunceli Uşak Van Yalova Yozgat Zonguldak'.split(' ');
   var $=function(id){return document.getElementById(id)};
-  var names=(window.Intl&&Intl.DisplayNames)?new Intl.DisplayNames(['en'],{type:'region'}):null;
+  var names=(window.Intl&&Intl.DisplayNames)?new Intl.DisplayNames([LANG],{type:'region'}):null;
   var countries=ISO.map(function(c){return {c:c,n:names?names.of(c):c}}).sort(function(a,b){return a.n.localeCompare(b.n)});
   countries.forEach(function(x){var o=document.createElement('option');o.value=x.c;o.textContent=x.n;$('c-nat').appendChild(o)});
   PROV.forEach(function(p){var o=document.createElement('option');o.value=p;o.textContent=p;$('c-prov').appendChild(o)});
-  var tl=new Intl.NumberFormat('en-US',{style:'currency',currency:'TRY',maximumFractionDigits:0});
-  var usd=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
+  var tl=new Intl.NumberFormat(U.locale,{style:'currency',currency:'TRY',maximumFractionDigits:0});
+  var usd=new Intl.NumberFormat(U.locale,{style:'currency',currency:'USD',maximumFractionDigits:0});
   function li(text,cls){var e=document.createElement('li');e.textContent=text;if(cls)e.className=cls;return e}
   function row(label,value,note){var tr=document.createElement('tr');var a=document.createElement('td');a.textContent=label;if(note){var s=document.createElement('span');s.className='calc-note';s.textContent=note;a.appendChild(s)}var b=document.createElement('td');b.textContent=value;tr.appendChild(a);tr.appendChild(b);return tr}
-  fetch('/data/property-config.json').then(function(r){return r.json()}).then(function(cfg){
+  Promise.all([fetch('/data/property-config.json').then(function(r){return r.json()}), LANG==='en'?null:fetch('/data/property-text-'+LANG+'.json').then(function(r){return r.json()})]).then(function(res){var cfg=res[0]; if(res[1])merge(cfg,res[1]);
     var fx=cfg.fx.USDTRY;
     $('c-fx').value=fx.value;
     document.querySelectorAll('[data-cfg]').forEach(function(el){var k=el.getAttribute('data-cfg');
@@ -469,24 +473,24 @@ document.querySelectorAll('.navlinks a').forEach(function(a){a.addEventListener(
       body.appendChild(row(f.label,tl.format(fmin)+' – '+tl.format(fmax),f.note));
       body.appendChild(row(c.revolvingFundForeignSurcharge.label,tl.format(c.revolvingFundForeignSurcharge.value)));
       ['valuationReport','earthquakeInsurance','swornTranslator','notaryTranslation','taxNumber','legalServices'].forEach(function(k){
-        var x=c[k]; body.appendChild(row(x.label,x.type==='free'?'No fee':(x.type==='variable'?'Variable':'Varies'),x.note))});
+        var x=c[k]; body.appendChild(row(x.label,x.type==='free'?U.noFee:(x.type==='variable'?U.variable:U.varies),x.note))});
       var add=c.revolvingFundForeignSurcharge.value;
-      $('o-total').textContent='Estimated fixed costs: '+tl.format(fee+fmin+add)+' – '+tl.format(fee+fmax+add)+' (about '+usd.format((fee+fmin+add)/rate)+' – '+usd.format((fee+fmax+add)/rate)+'), plus the items marked "varies".';
+      $('o-total').textContent=U.total1+tl.format(fee+fmin+add)+' – '+tl.format(fee+fmax+add)+U.total2+usd.format((fee+fmin+add)/rate)+' – '+usd.format((fee+fmax+add)/rate)+U.total3;
       var p=cfg.purposes[$('c-purpose').value], box=$('o-purpose'); box.innerHTML='';
       var h=document.createElement('h3');h.textContent=p.label;box.appendChild(h);
       var ul=document.createElement('ul');
       function threshold(t,what){if(!t)return;var ok=priceUSD>=t.value;
-        ul.appendChild(li(what+': at least '+usd.format(t.value)+'. Your price is about '+usd.format(priceUSD)+(ok?', which meets this amount.':', which is below this amount.'),ok?'calc-ok':'calc-no'))}
-      threshold(p.minInvestmentUSD,'Minimum investment');
-      threshold(p.minValueUSD,'Minimum property value');
-      if(p.noSaleYears)ul.appendChild(li('The property may not be sold for '+p.noSaleYears.value+' years (annotation in the land register).'));
+        ul.appendChild(li(what+U.atLeast+usd.format(t.value)+U.yourPrice+usd.format(priceUSD)+(ok?U.meets:U.below),ok?'calc-ok':'calc-no'))}
+      threshold(p.minInvestmentUSD,U.minInvestment);
+      threshold(p.minValueUSD,U.minValue);
+      if(p.noSaleYears)ul.appendChild(li(U.noSale1+p.noSaleYears.value+U.noSale2));
       (p.conditions||[]).forEach(function(x){ul.appendChild(li(x.text))});
-      if(!ul.children.length)ul.appendChild(li('No additional conditions apply beyond the general rules below.'));
+      if(!ul.children.length)ul.appendChild(li(U.noExtra));
       box.appendChild(ul);
       var nat=cfg.restrictions.nationalityNotes.countries[$('c-nat').value];
       if(nat){var w=document.createElement('p');w.className='calc-no';w.textContent=nat;box.appendChild(w)}
       var r=$('o-restr'); r.innerHTML=''; cfg.restrictions.general.forEach(function(x){r.appendChild(li(x.text))});
-      r.appendChild(li('Province selected: '+$('c-prov').value+'. Whether a specific parcel lies in a restricted zone is checked by the Land Registry for that parcel.'));
+      r.appendChild(li(U.prov1+$('c-prov').value+U.prov2));
       var d=$('o-docs'); d.innerHTML=''; cfg.documents.forEach(function(x){d.appendChild(li(x.text))});
       var s=$('o-steps'); s.innerHTML=''; cfg.steps.forEach(function(x){var e=li('');var b=document.createElement('strong');b.textContent=x.title+'. ';e.appendChild(b);e.appendChild(document.createTextNode(x.text));s.appendChild(e)});
       $('calc-out').hidden=false; $('calc-out').scrollIntoView({behavior:'smooth',block:'start'});

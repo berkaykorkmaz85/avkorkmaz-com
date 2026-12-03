@@ -283,5 +283,18 @@
       "text": "If relevant, apply for a residence permit or for citizenship; register utilities and the property tax."
     }
   ],
-  "disclaimer": "This tool provides general information only and does not constitute legal advice. Figures are estimates and may change."
+  "disclaimer": "This tool provides general information only and does not constitute legal advice. Figures are estimates and may change.",
+  "blueCard": {
+    "_note": "For the German version (Mavi Kart holders).",
+    "rule": {
+      "text": "Holders of the Blue Card (Mavi Kart) - persons who were Turkish by birth and gave up Turkish citizenship with permission, and their descendants up to the third degree - continue to enjoy the rights of Turkish citizens, with the listed exceptions; for property acquisition they are treated like Turkish citizens.",
+      "source": "Law No. 5901, Art. 28(1); Law No. 2644, Art. 36(1)",
+      "status": "OK"
+    },
+    "dab": {
+      "text": "In practice the Foreign Currency Purchase Certificate (DAB) is not required from Blue Card holders, but the Land Registry may ask for evidence of the source of funds; confirm with the Land Registry office.",
+      "source": "Secondary sources (law firms, 2026); no official TKGM text found",
+      "status": "OK-with-caveat"
+    }
+  }
 }
