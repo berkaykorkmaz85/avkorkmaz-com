@@ -34,3 +34,5 @@ footer a:hover,.footer-grid a:hover{color:#fff !important;}
 .kt-calc button,.nl-row button,.art-more button:hover{color:#fff !important;}
 #cookieBanner a{color:#fff !important;}
 .credentials dt,.about-photo figcaption span,.principle .num{font-family:"Work Sans",ui-sans-serif,system-ui,sans-serif !important; text-transform:none !important; letter-spacing:.01em !important; color:var(--text-muted) !important;}
+/* Tablo başlıkları: eski altın kural yerine siyah */
+table.data th{background:var(--ink) !important; color:#fff !important;}

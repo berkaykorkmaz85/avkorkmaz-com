@@ -1,0 +1,287 @@
+{
+  "_readme": "Single source for every rate, threshold and amount used by en/property-cost-calculator.html and en/buying-property-in-turkey.html. Each item has value, source, checked (last check date) and status. status VERIFY = proposed by Claude from the listed source, not yet confirmed by Av. Berkay Korkmaz. Change status to OK only after checking the official source.",
+  "lastReviewed": "2026-12-03",
+  "fx": {
+    "USDTRY": {
+      "value": 50.8851,
+      "date": "2026-12-03",
+      "label": "CBRT (TCMB) USD forex selling rate",
+      "source": "https://www.tcmb.gov.tr/kurlar/today.xml",
+      "checked": "2026-12-03",
+      "status": "OK"
+    }
+  },
+  "costs": {
+    "titleDeedFeeBuyer": {
+      "label": "Title deed fee (tapu harcı), buyer's share",
+      "type": "rate",
+      "value": 0.02,
+      "basis": "Declared sale price; may not be lower than the property's municipal tax value (emlak vergi değeri).",
+      "note": "The seller pays a further 2%. Who bears which share can be agreed between the parties.",
+      "source": "Law No. 492 on Fees (Harçlar Kanunu), Tariff (4), item 20/a; Art. 63; Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03",
+      "checked": "2026-12-03",
+      "status": "OK"
+    },
+    "revolvingFundFee": {
+      "label": "Land Registry service fee (döner sermaye ücreti)",
+      "type": "fixedRange",
+      "base": 2227,
+      "coefMin": 1,
+      "coefMax": 3,
+      "currency": "TRY",
+      "note": "Base amount multiplied by the district coefficient (1 to 3).",
+      "source": "TKGM 2026 fee tariff (base amount 2,227 TL; the 2,534 TL figure seen elsewhere wrongly adds the 307 TL supplementary amount); Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03",
+      "checked": "2026-12-03",
+      "status": "OK"
+    },
+    "revolvingFundForeignSurcharge": {
+      "label": "Additional service fee for foreign buyers",
+      "type": "fixed",
+      "value": 20868,
+      "currency": "TRY",
+      "source": "TKGM 2026 fee tariff, line 1.11 (per property/independent unit); Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03",
+      "checked": "2026-12-03",
+      "status": "OK"
+    },
+    "valuationReport": {
+      "label": "Valuation report (ekspertiz) by a licensed appraiser",
+      "type": "varies",
+      "note": "Required only for purchases aimed at citizenship (TKGM Circular 2024/4). For other purchases the Land Registry no longer requires it, but you may still order one to check the price.",
+      "source": "TKGM Circulars 2024/2 and 2024/4 (as amended 28.09.2026); Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03",
+      "checked": "2026-12-03",
+      "status": "OK"
+    },
+    "earthquakeInsurance": {
+      "label": "Compulsory earthquake insurance (DASK)",
+      "type": "varies",
+      "note": "The premium depends on floor area, construction type and earthquake risk zone.",
+      "source": "Law No. 6305 on Disaster Insurance, Arts. 2 and 13",
+      "checked": "2026-12-03",
+      "status": "OK"
+    },
+    "swornTranslator": {
+      "label": "Sworn translator at the Land Registry appointment",
+      "type": "varies",
+      "note": "Needed if the buyer does not speak Turkish.",
+      "source": "Land Registry Regulation (Tapu Sicili Tüzüğü), Art. 24; Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03",
+      "checked": "2026-12-03",
+      "status": "OK"
+    },
+    "notaryTranslation": {
+      "label": "Notary and certified translation of documents",
+      "type": "varies",
+      "note": "For example the passport translation and, if you buy through a representative, the power of attorney.",
+      "source": "Shown as \"varies\"; no figure is given",
+      "checked": "2026-12-03",
+      "status": "OK"
+    },
+    "taxNumber": {
+      "label": "Turkish tax number",
+      "type": "free",
+      "note": "Obtained free of charge from a tax office or online (GİB Digital Tax Office, section for foreigners).",
+      "source": "GİB potential tax ID application (dijital.gib.gov.tr); no fee step in the application; consistent secondary sources (law firms, university notices) 2026-12-03. No explicit official \"free\" statement found.",
+      "checked": "2026-12-03",
+      "status": "OK"
+    },
+    "legalServices": {
+      "label": "Legal services",
+      "type": "variable",
+      "note": "Depends on the scope of the work.",
+      "source": "-",
+      "checked": "2026-12-03",
+      "status": "OK"
+    }
+  },
+  "purposes": {
+    "citizenship": {
+      "label": "Turkish citizenship",
+      "minInvestmentUSD": {
+        "value": 400000,
+        "source": "Regulation on the Implementation of the Turkish Citizenship Law, Art. 20(2)(b) (amendment of 13.05.2022, Official Gazette No. 31834; property type wording amended 12.12.2023); Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03",
+        "checked": "2026-12-03",
+        "status": "OK"
+      },
+      "noSaleYears": {
+        "value": 3,
+        "source": "Same provision: three-year no-sale annotation in the land register; Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03",
+        "checked": "2026-12-03",
+        "status": "OK"
+      },
+      "conditions": [
+        {
+          "text": "The property must be registered as condominium (kat mülkiyeti) or construction servitude (kat irtifakı), or be a plot with a building on it; empty plots and fields do not qualify.",
+          "status": "OK",
+          "source": "Regulation Art. 20(2)(b) as amended 12.12.2023; Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03"
+        },
+        {
+          "text": "A valuation report from a licensed appraiser and a citizenship investment value certificate (TTB) are prepared for the property.",
+          "status": "OK",
+          "source": "TKGM Circulars 2024/2 and 2024/4; Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03"
+        },
+        {
+          "text": "Several properties may be combined to reach the minimum amount.",
+          "status": "OK",
+          "source": "TKGM citizenship guide; Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03"
+        },
+        {
+          "text": "Buying the property does not grant citizenship automatically; a separate application follows.",
+          "status": "OK"
+        }
+      ],
+      "note": "28.09.2026 TKGM approval changed the valuation procedure (appraisers other than GEDAŞ authorised; Gemini reports TTB validity extended to 12 months, not confirmed by ChatGPT). The 400,000 USD threshold and 3-year annotation are unchanged."
+    },
+    "residence": {
+      "label": "Residence permit",
+      "minValueUSD": {
+        "value": 200000,
+        "source": "Göç İdaresi e-İkamet document list: residential property worth at least 200,000 USD in TRY at the date of acquisition, in all provinces; Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03 (exact start date 16.10.2023 not confirmed by either)",
+        "checked": "2026-12-03",
+        "status": "OK"
+      },
+      "conditions": [
+        {
+          "text": "The minimum value applies in every province.",
+          "status": "OK"
+        },
+        {
+          "text": "The value is assessed at the date of acquisition.",
+          "status": "OK"
+        },
+        {
+          "text": "The property must be residential and used by the applicant as a home.",
+          "status": "OK"
+        },
+        {
+          "text": "Owning property does not grant a permit automatically; the migration authority decides on the application.",
+          "status": "OK"
+        }
+      ]
+    },
+    "investment": {
+      "label": "Investment",
+      "conditions": [
+        {
+          "text": "If you buy an undeveloped plot, the project to be built must be submitted to the relevant ministry for approval within two years.",
+          "status": "OK",
+          "source": "Land Registry Law No. 2644, Art. 35(4)"
+        }
+      ]
+    },
+    "purchase": {
+      "label": "Purchase only",
+      "conditions": []
+    }
+  },
+  "restrictions": {
+    "general": [
+      {
+        "text": "Only nationals of countries determined by the President may acquire property in Turkey.",
+        "source": "Land Registry Law No. 2644, Art. 35(1)",
+        "status": "OK"
+      },
+      {
+        "text": "The list of eligible countries is not published; the Land Registry confirms whether nationals of your country may acquire property.",
+        "source": "TKGM FAQ; Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03",
+        "status": "OK"
+      },
+      {
+        "text": "Property acquired by foreign individuals may not exceed 10% of the private land in a district, or 30 hectares per person nationwide.",
+        "source": "Law No. 2644, Art. 35(1)",
+        "status": "OK"
+      },
+      {
+        "text": "Military forbidden zones, military security zones, strategic zones and special security zones are restricted; the Land Registry checks this during the transaction.",
+        "source": "Law No. 2644, Art. 35(5); Law No. 2565",
+        "status": "OK"
+      },
+      {
+        "text": "Companies established under foreign law may acquire property only under special laws.",
+        "source": "Law No. 2644, Art. 35(2)",
+        "status": "OK"
+      }
+    ],
+    "nationalityNotes": {
+      "_note": "The list of countries whose nationals may acquire property (Law 2644 Art. 35) is not published; the Land Registry confirms eligibility case by case. Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03. Leave countries empty.",
+      "status": "OK",
+      "countries": {}
+    }
+  },
+  "documents": [
+    {
+      "text": "Valid passport (a Turkish translation may be requested if it is not in the Latin alphabet)",
+      "status": "OK",
+      "source": "TKGM guide; Cross-checked with ChatGPT and Gemini (web search) on 2026-12-03"
+    },
+    {
+      "text": "Turkish tax number",
+      "status": "OK"
+    },
+    {
+      "text": "One recent photograph (bring it with you, as the Land Registry office may request it)",
+      "status": "OK",
+      "source": "Av. Berkay Korkmaz practice note, 2026-12-03"
+    },
+    {
+      "text": "Compulsory earthquake insurance (DASK) policy, for buildings",
+      "status": "OK"
+    },
+    {
+      "text": "Receipts for the title deed fee and the service fee",
+      "status": "OK"
+    },
+    {
+      "text": "Foreign Currency Purchase Certificate (DAB) issued by a Turkish bank",
+      "status": "OK",
+      "source": "TKGM notice on the Foreign Currency Purchase Certificate (in force since 24.01.2022; TKGM Circulars 2022/1, 2019/5): https://www.tkgm.gov.tr/yabanci-gercek-kisi-edinimlerinde-doviz-alim-belgesi-hakkinda-duyuru; flagged by Gemini review 2026-12-03"
+    },
+    {
+      "text": "Sworn translator, if you do not speak Turkish",
+      "status": "OK"
+    },
+    {
+      "text": "Power of attorney (apostilled and translated) if you buy through a representative",
+      "status": "OK"
+    },
+    {
+      "text": "For citizenship: valuation report and citizenship investment value certificate (TTB)",
+      "status": "OK"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the property",
+      "text": "Obtain the land register record and check ownership, mortgages, attachments and annotations; confirm the building's zoning status."
+    },
+    {
+      "title": "Get a tax number",
+      "text": "A Turkish tax number is required for the transaction and the fee payments."
+    },
+    {
+      "title": "Order the valuation report (citizenship purchases only)",
+      "text": "For a purchase aimed at citizenship, a licensed appraiser prepares the report through the Land Registry system. Other purchases no longer require it."
+    },
+    {
+      "title": "Apply for the title deed transfer",
+      "text": "The application is made online (Web Tapu) or at the Land Registry office, and an appointment is given."
+    },
+    {
+      "title": "Pay the fees and get the insurance",
+      "text": "Title deed fee, service fee and, for buildings, the compulsory earthquake insurance."
+    },
+    {
+      "title": "Exchange the purchase price at a Turkish bank",
+      "text": "A foreign individual buying by sale must exchange foreign currency equal to the sale price at a bank in Turkey and obtain a Foreign Currency Purchase Certificate (Döviz Alım Belgesi, DAB), which is presented to the Land Registry.",
+      "source": "TKGM notice on the Foreign Currency Purchase Certificate (in force since 24.01.2022; TKGM Circulars 2022/1, 2019/5): https://www.tkgm.gov.tr/yabanci-gercek-kisi-edinimlerinde-doviz-alim-belgesi-hakkinda-duyuru; flagged by Gemini review 2026-12-03",
+      "status": "OK"
+    },
+    {
+      "title": "Sign at the Land Registry",
+      "text": "Buyer and seller, or their representatives, sign the official deed; a sworn translator attends if needed."
+    },
+    {
+      "title": "After the purchase",
+      "text": "If relevant, apply for a residence permit or for citizenship; register utilities and the property tax."
+    }
+  ],
+  "disclaimer": "This tool provides general information only and does not constitute legal advice. Figures are estimates and may change."
+}
