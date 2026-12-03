@@ -2,11 +2,11 @@
 shortcut: copies head/header/footer from en/divorce-in-turkey-for-foreigners.html; rerun after template changes."""
 import re, json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-TEMPLATES = {'en': 'en/divorce-in-turkey-for-foreigners.html', 'ru': 'ru/razvod-v-turtsii.html', 'de': 'de/geerbte-immobilie-tuerkei-verkaufen-aus-dem-ausland.html'}
+TEMPLATES = {'en': 'en/divorce-in-turkey-for-foreigners.html', 'ru': 'ru/razvod-v-turtsii.html', 'de': 'de/geerbte-immobilie-tuerkei-verkaufen-aus-dem-ausland.html', 'ar': 'ar/muhami-fi-turkiya.html'}
 # language versions of each page, for hreflang (x-default = en)
 VERSIONS = {
-    'guide': {'en': 'en/buying-property-in-turkey.html', 'ru': 'ru/pokupka-nedvizhimosti-v-turtsii.html', 'de': 'de/immobilienkauf-tuerkei-auslaender.html'},
-    'calc': {'en': 'en/property-cost-calculator.html', 'ru': 'ru/kalkulyator-pokupki-nedvizhimosti.html', 'de': 'de/kostenrechner-immobilienkauf-tuerkei.html'},
+    'guide': {'en': 'en/buying-property-in-turkey.html', 'ru': 'ru/pokupka-nedvizhimosti-v-turtsii.html', 'de': 'de/immobilienkauf-tuerkei-auslaender.html', 'ar': 'ar/shiraa-aqar-fi-turkiya.html'},
+    'calc': {'en': 'en/property-cost-calculator.html', 'ru': 'ru/kalkulyator-pokupki-nedvizhimosti.html', 'de': 'de/kostenrechner-immobilienkauf-tuerkei.html', 'ar': 'ar/hasibat-takalif-shiraa-aqar.html'},
 }
 
 def page(slug, title, desc, ldjson, article, extra_css='', extra_js='', lang='en', group=None):
