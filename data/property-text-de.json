@@ -1,0 +1,56 @@
+{
+  "_readme": "German texts for the property calculator. Only texts: all numbers come from property-config.json. Array order must match property-config.json.",
+  "fx": { "USDTRY": { "label": "USD-Devisenverkaufskurs der türkischen Zentralbank (TCMB)" } },
+  "costs": {
+    "titleDeedFeeBuyer": { "label": "Grundbuchgebühr (tapu harcı), Anteil des Käufers", "note": "Der Verkäufer zahlt weitere 2 %. Wer welchen Anteil trägt, können die Parteien vereinbaren.", "basis": "Angegebener Kaufpreis; er darf nicht unter dem Grundsteuerwert der Immobilie (emlak vergi değeri) liegen." },
+    "revolvingFundFee": { "label": "Dienstleistungsgebühr des Grundbuchamts (döner sermaye ücreti)", "note": "Grundbetrag multipliziert mit dem Bezirkskoeffizienten (1 bis 3)." },
+    "revolvingFundForeignSurcharge": { "label": "Zusätzliche Gebühr für ausländische Käufer" },
+    "valuationReport": { "label": "Wertgutachten (ekspertiz) eines zugelassenen Sachverständigen", "note": "Nur beim Kauf zum Erwerb der Staatsbürgerschaft vorgeschrieben (Rundschreiben TKGM 2024/4). Bei anderen Käufen verlangt das Grundbuchamt es nicht mehr; Sie können es aber zur Preisprüfung beauftragen." },
+    "earthquakeInsurance": { "label": "Pflicht-Erdbebenversicherung (DASK)", "note": "Die Prämie hängt von Wohnfläche, Bauart und Erdbebenrisikozone ab." },
+    "swornTranslator": { "label": "Vereidigter Dolmetscher beim Termin im Grundbuchamt", "note": "Erforderlich, wenn der Käufer kein Türkisch spricht." },
+    "notaryTranslation": { "label": "Notar und beglaubigte Übersetzungen", "note": "Zum Beispiel die Übersetzung des Reisepasses und, beim Kauf über einen Vertreter, die Vollmacht." },
+    "taxNumber": { "label": "Türkische Steuernummer", "note": "Kostenlos beim Finanzamt oder online erhältlich (Digitales Finanzamt der GİB, Bereich für Ausländer)." },
+    "legalServices": { "label": "Rechtliche Beratung", "note": "Abhängig vom Umfang der Tätigkeit." }
+  },
+  "purposes": {
+    "citizenship": { "label": "Türkische Staatsbürgerschaft", "conditions": [
+      { "text": "Die Immobilie muss als Wohnungseigentum (kat mülkiyeti) oder als Vorstufe zum Wohnungseigentum (kat irtifakı) eingetragen sein, oder es muss sich um ein bebautes Grundstück handeln; unbebaute Grundstücke und Ackerland genügen nicht." },
+      { "text": "Für die Immobilie werden ein Gutachten eines zugelassenen Sachverständigen und eine Bescheinigung über den für die Staatsbürgerschaft maßgeblichen Wert (Tutar Tespit Belgesi, TTB) erstellt." },
+      { "text": "Mehrere Immobilien können zusammengerechnet werden, um den Mindestbetrag zu erreichen." },
+      { "text": "Der Erwerb der Immobilie führt nicht automatisch zur türkischen Staatsangehörigkeit; hierfür muss ein gesonderter Antrag gestellt werden." } ] },
+    "residence": { "label": "Aufenthaltserlaubnis", "conditions": [
+      { "text": "Der Mindestwert gilt in allen Provinzen." },
+      { "text": "Maßgeblich ist der Wert zum Zeitpunkt des Erwerbs." },
+      { "text": "Bei der Immobilie muss es sich um eine Wohnimmobilie handeln, die der Antragsteller selbst bewohnt." },
+      { "text": "Der Besitz einer Immobilie führt nicht automatisch zu einer Aufenthaltserlaubnis; über den Antrag entscheidet die zuständige Migrationsbehörde." } ] },
+    "investment": { "label": "Investition", "conditions": [
+      { "text": "Wer ein unbebautes Grundstück kauft, muss das geplante Bauprojekt innerhalb von zwei Jahren dem zuständigen Ministerium zur Genehmigung vorlegen." } ] },
+    "purchase": { "label": "Nur Kauf" }
+  },
+  "restrictions": { "general": [
+    { "text": "Immobilien in der Türkei dürfen Staatsangehörige der vom Präsidenten bestimmten Staaten erwerben." },
+    { "text": "Die Liste dieser Staaten wird nicht veröffentlicht; das Grundbuchamt bestätigt, ob Staatsangehörige Ihres Landes erwerben dürfen." },
+    { "text": "Die von Ausländern erworbene Fläche darf 10 % der privaten Flächen eines Bezirks und landesweit 30 Hektar je Person nicht überschreiten." },
+    { "text": "Militärische Sperrgebiete, militärische Sicherheitszonen, strategische Zonen und besondere Sicherheitszonen sind für den Erwerb gesperrt; das Grundbuchamt prüft dies beim Rechtsgeschäft." },
+    { "text": "Nach ausländischem Recht gegründete Gesellschaften dürfen Immobilien nur nach besonderen Gesetzen erwerben." } ] },
+  "documents": [
+    { "text": "Gültiger Reisepass (ist er nicht in lateinischer Schrift ausgestellt, kann eine türkische Übersetzung verlangt werden)" },
+    { "text": "Türkische Steuernummer" },
+    { "text": "Ein aktuelles Passfoto (bringen Sie es auf jeden Fall mit, das Grundbuchamt kann es verlangen)" },
+    { "text": "Police der Pflicht-Erdbebenversicherung (DASK), bei Gebäuden" },
+    { "text": "Zahlungsbelege für die Grundbuchgebühr und die Dienstleistungsgebühr" },
+    { "text": "Devisenankaufsbescheinigung (DAB) einer türkischen Bank" },
+    { "text": "Vereidigter Dolmetscher, wenn Sie kein Türkisch sprechen" },
+    { "text": "Vollmacht (mit Apostille und Übersetzung), wenn Sie über einen Vertreter kaufen" },
+    { "text": "Für die Staatsbürgerschaft: Wertgutachten und Bescheinigung über den maßgeblichen Wert (TTB)" } ],
+  "steps": [
+    { "title": "Immobilie prüfen", "text": "Lassen Sie sich einen Grundbuchauszug geben und prüfen Sie Eigentümer, Hypotheken, Pfändungen sowie sonstige Belastungen und Vermerke; klären Sie den baurechtlichen Status der Immobilie." },
+    { "title": "Steuernummer beantragen", "text": "Für das Rechtsgeschäft und die Gebührenzahlungen ist eine türkische Steuernummer erforderlich." },
+    { "title": "Wertgutachten beauftragen (nur beim Kauf zur Staatsbürgerschaft)", "text": "Beim Kauf zum Erwerb der Staatsbürgerschaft erstellt ein zugelassener Sachverständiger das Gutachten über das System des Grundbuchamts. Bei anderen Käufen ist es nicht erforderlich." },
+    { "title": "Eigentumsübertragung beantragen", "text": "Der Antrag wird online (Web Tapu) oder beim Grundbuchamt gestellt; anschließend wird ein Termin vergeben." },
+    { "title": "Gebühren zahlen und Versicherung abschließen", "text": "Zahlen Sie die Grundbuchgebühr und die Dienstleistungsgebühr und schließen Sie bei Gebäuden die Pflicht-Erdbebenversicherung ab." },
+    { "title": "Kaufpreis bei einer türkischen Bank umtauschen", "text": "Ein ausländischer Käufer muss Devisen in Höhe des Kaufpreises bei einer Bank in der Türkei umtauschen und eine Devisenankaufsbescheinigung (Döviz Alım Belgesi, DAB) erhalten, die dem Grundbuchamt vorgelegt wird." },
+    { "title": "Im Grundbuchamt unterschreiben", "text": "Käufer und Verkäufer oder ihre Vertreter unterzeichnen die amtliche Urkunde, und das Eigentum wird im Grundbuch eingetragen; bei Bedarf wirkt ein vereidigter Dolmetscher mit." },
+    { "title": "Nach dem Kauf", "text": "Stellen Sie gegebenenfalls den Antrag auf Aufenthaltserlaubnis oder Staatsbürgerschaft; schließen Sie die Versorgungsverträge ab und melden Sie die Immobilie für die Grundsteuer an." } ],
+  "disclaimer": "Dieses Tool bietet nur allgemeine Informationen und ersetzt keine Rechtsberatung. Die Beträge sind Schätzungen und können sich ändern."
+}

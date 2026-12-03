@@ -88,7 +88,7 @@ ARTICLE = f'''  <div class="wrap article-head">
 
     <h2 id="process">How does the title deed transfer work?</h2>
     <ol class="calc-steps">{STEPS}</ol>
-    <p>The sale is completed only when the official deed is signed at the Land Registry; a private sale contract alone does not transfer ownership. Before paying any significant amount, check the land register record for mortgages, attachments and annotations.</p>
+    <p>Ownership passes only on registration in the land register, which takes place at the Land Registry appointment after the official deed is signed (Turkish Civil Code, Art. 705); a private sale contract alone does not transfer ownership. Before paying any significant amount, check the land register record for mortgages, attachments and annotations.</p>
 
     <h2 id="documents">Which documents do you need?</h2>
     <ul class="checklist">{DOCS}</ul>
