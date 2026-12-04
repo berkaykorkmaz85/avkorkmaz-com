@@ -6,6 +6,7 @@ TEMPLATES = {'en': 'en/divorce-in-turkey-for-foreigners.html', 'ru': 'ru/razvod-
 # language versions of each page, for hreflang (x-default = en)
 VERSIONS = {
     'guide': {'en': 'en/buying-property-in-turkey.html', 'ru': 'ru/pokupka-nedvizhimosti-v-turtsii.html', 'de': 'de/immobilienkauf-tuerkei-auslaender.html', 'ar': 'ar/shiraa-aqar-fi-turkiya.html'},
+    'deed': {'en': 'en/check-title-deed-before-buying-property-in-turkey.html', 'ru': 'ru/proverka-tapu-pered-pokupkoy.html', 'de': 'de/grundbuch-pruefen-vor-immobilienkauf-tuerkei.html', 'ar': 'ar/fahs-sanad-al-tabu-qabl-al-shiraa.html'},
     'calc': {'en': 'en/property-cost-calculator.html', 'ru': 'ru/kalkulyator-pokupki-nedvizhimosti.html', 'de': 'de/kostenrechner-immobilienkauf-tuerkei.html', 'ar': 'ar/hasibat-takalif-shiraa-aqar.html'},
 }
 

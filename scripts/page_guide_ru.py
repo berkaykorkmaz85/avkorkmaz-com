@@ -120,6 +120,7 @@ ARTICLE = f'''  <div class="wrap article-head">
       <h2>Читайте также</h2>
       <ul>
         <li><a href="/ru/kalkulyator-pokupki-nedvizhimosti.html">Калькулятор расходов и этапов покупки недвижимости</a></li>
+        <li><a href="/ru/proverka-tapu-pered-pokupkoy.html">Как проверить тапу в Турции перед покупкой</a></li>
         <li><a href="/ru/advokat-v-turtsii.html">Русскоязычный адвокат в Турции</a></li>
         <li><a href="/ru/razvod-v-turtsii.html">Развод в Турции для иностранцев</a></li>
         <li><a href="/en/buying-property-in-turkey.html">English: Buying Property in Turkey as a Foreigner</a></li>

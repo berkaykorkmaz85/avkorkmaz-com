@@ -121,6 +121,7 @@ ARTICLE = f'''  <div class="wrap article-head">
       <h2>اقرأ أيضًا</h2>
       <ul>
         <li><a href="/ar/hasibat-takalif-shiraa-aqar.html">حاسبة تكاليف شراء العقار وخطوات المعاملة</a></li>
+        <li><a href="/ar/fahs-sanad-al-tabu-qabl-al-shiraa.html">كيف تفحص قيد الطابو في تركيا قبل الشراء</a></li>
         <li><a href="/ar/muhami-fi-turkiya.html">محامٍ في تركيا: خدمات قانونية باللغة العربية</a></li>
         <li><a href="/en/buying-property-in-turkey.html">English: Buying Property in Turkey as a Foreigner</a></li>
       </ul>
