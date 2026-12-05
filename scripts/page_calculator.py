@@ -95,6 +95,7 @@ ARTICLE = r'''  <div class="wrap article-head">
       <ul>
         <li><a href="/en/buying-property-in-turkey.html">Buying Property in Turkey as a Foreigner: Legal Guide</a></li>
         <li><a href="/en/selling-inherited-property-in-turkey-from-abroad.html">Selling Inherited Property in Turkey from Abroad</a></li>
+        <li><a href="/en/legal-calculators.html">All Legal Calculators</a></li>
         <li><a href="/english-speaking-lawyer-denizli.html">English-Speaking Lawyer in Denizli</a></li>
       </ul>
     </div>
