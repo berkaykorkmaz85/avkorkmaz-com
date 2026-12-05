@@ -450,11 +450,15 @@ window.CALC_UI={"locale": "de-DE", "noFee": "Kostenlos", "variable": "Je nach Um
   var usd=new Intl.NumberFormat(U.locale,{style:'currency',currency:'USD',maximumFractionDigits:0});
   function li(text,cls){var e=document.createElement('li');e.textContent=text;if(cls)e.className=cls;return e}
   function row(label,value,note){var tr=document.createElement('tr');var a=document.createElement('td');a.textContent=label;if(note){var s=document.createElement('span');s.className='calc-note';s.textContent=note;a.appendChild(s)}var b=document.createElement('td');b.textContent=value;tr.appendChild(a);tr.appendChild(b);return tr}
-  Promise.all([fetch('/data/property-config.json').then(function(r){return r.json()}), LANG==='en'?null:fetch('/data/property-text-'+LANG+'.json').then(function(r){return r.json()}), fetch('/api/fx').then(function(r){return r.ok?r.json():null}).catch(function(){return null})]).then(function(res){var cfg=res[0]; if(res[1])merge(cfg,res[1]);
-    var fx=cfg.fx.USDTRY, live=res[2]; if(live&&live.value>0){fx.value=live.value; fx.date=live.date;}
-    $('c-fx').value=fx.value;
-    document.querySelectorAll('[data-cfg]').forEach(function(el){var k=el.getAttribute('data-cfg');
-      el.textContent=k==='lastReviewed'?cfg.lastReviewed:k==='fxLabel'?(fx.value+' TRY ('+fx.label+', '+fx.date+')'):cfg[k]});
+  Promise.all([fetch('/data/property-config.json').then(function(r){return r.json()}), LANG==='en'?null:fetch('/data/property-text-'+LANG+'.json').then(function(r){return r.json()})]).then(function(res){var cfg=res[0]; if(res[1])merge(cfg,res[1]);
+    var fx=cfg.fx.USDTRY;
+    function showFx(){ $('c-fx').value=fx.value;
+      document.querySelectorAll('[data-cfg]').forEach(function(el){var k=el.getAttribute('data-cfg');
+        el.textContent=k==='lastReviewed'?cfg.lastReviewed:k==='fxLabel'?(fx.value+' TRY ('+fx.label+', '+fx.date+')'):cfg[k]}); }
+    showFx();
+    // live CBRT rate arrives later; never overwrite a rate the user has typed
+    var typed=false; $('c-fx').addEventListener('input',function(){typed=true});
+    fetch('/api/fx').then(function(r){return r.ok?r.json():null}).then(function(l){ if(l&&l.value>0&&!typed){fx.value=l.value; fx.date=l.date; showFx();} }).catch(function(){});
     $('calc').addEventListener('submit',function(ev){
       ev.preventDefault();
       if(!$('calc').reportValidity())return;
