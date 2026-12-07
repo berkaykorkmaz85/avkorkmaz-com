@@ -125,7 +125,7 @@ Eyebrow (alan · dil) → h1 → lead (soluk, 18px) → meta satırı: "Av. Berk
 Kemik kutu, beyaz inputlar, ince kenar, 2px köşe; etiket inputun üstünde. Sonuç tablosu `table.data`. Varsayılan değerlerin kaynağı ve tarihi inputun altında küçük soluk metinle yazılır; canlı veri (TCMB kuru) gelirse sessizce güncellenir, kullanıcının yazdığı değer ezilmez.
 
 ### Footer
-Koyu zemin, beyaz/soluk metin, "KORKMAZ HUKUK" serif kelime.
+Koyu zemin, beyaz/soluk metin, "KORKMAZ HUKUK" serif kelime. Altında `address.footer-addr`: büro adı, açık adres, telefon, e-posta (her sayfada aynı NAP; Arapçada LTR, sağa yaslı).
 
 ## Yap / Yapma
 

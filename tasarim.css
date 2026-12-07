@@ -40,3 +40,5 @@ table.data th{background:var(--ink) !important; color:#fff !important;}
 /* nav: logo ve randevu butonu daralınca kırılmasın */
 .nav .wordmark{flex-shrink:0;}
 .nav > .btn-primary{white-space:nowrap;}
+.footer-addr{flex-basis:100%; font-style:normal !important; font-size:13px; line-height:1.6; color:var(--text-on-ink-muted);}
+[dir="rtl"] .footer-addr{direction:ltr; text-align:right;}
