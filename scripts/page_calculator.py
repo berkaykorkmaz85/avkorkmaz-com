@@ -1,6 +1,6 @@
 SLUG = 'en/property-cost-calculator.html'
 
-FORM = r'''    <form class="calc consult" name="consultation-en" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+FORM = r'''    <form class="calc consult" name="consultation-en" method="POST" action="/en/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="consultation-en">
       <p hidden><label>Do not fill this in: <input name="bot-field"></label></p>
       <div class="calc-grid">
