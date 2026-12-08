@@ -14,12 +14,12 @@ FORM = r'''    <form class="calc consult" name="consultation-en" method="POST" d
         </label>
       </div>
       <label>Message<textarea name="message" rows="5" required></textarea></label>
-      <label class="consent"><input type="checkbox" name="consent" value="yes" required> I have read the <a class="inline" href="/en/privacy-notice.html">privacy notice</a> and consent to the processing of my personal data, including its transfer abroad, for the purpose of answering my request.</label>
+      <p class="consent">We use the details you send only to answer your request. How we process them, including transfer to our e-mail provider abroad, is explained in our <a class="inline" href="/en/privacy-notice.html">privacy notice</a>.</p>
       <button class="btn btn-primary" type="submit">Send</button>
     </form>'''
 
-# shortcut: consultation form disabled until the English privacy notice text is provided; then set USE_FORM = True
-USE_FORM = False
+# no consent checkbox: enquiries rest on KVKK 5(2)(c)/(f) and 9(6)(b), not consent (Board principle decision 2026/347)
+USE_FORM = True
 CONTACT_LINKS = r'''    <p><a class="btn btn-primary" href="mailto:info@avkorkmaz.com">Write by e-mail</a> &nbsp; <a class="inline" href="https://wa.me/905071945550" rel="noopener">or on WhatsApp</a></p>'''
 
 ARTICLE = r'''  <div class="wrap article-head">
@@ -111,8 +111,7 @@ CSS = r'''
 .calc-price{display:flex; gap:8px;} .calc-price select{width:96px; flex:none;}
 .calc-fx small{font-weight:400; color:var(--text-muted); font-size:13px;}
 .calc textarea{resize:vertical;}
-.calc .consent{flex-direction:row; align-items:flex-start; gap:10px; font-weight:400; margin:16px 0 20px;}
-.calc .consent input{width:auto; margin-top:3px;}
+.calc .consent{margin:16px 0 20px; font-size:14px; color:var(--text-muted);}
 .calc-table td:last-child{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap;}
 .calc-total{font-weight:600; margin-top:12px;}
 .calc-note{display:block; font-size:13px; color:var(--text-muted); font-weight:400;}
