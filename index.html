@@ -1089,7 +1089,7 @@ el.querySelector('.fs-close').addEventListener('click',function(){el.hidden=true
       </div>
       <div class="info-row">
         <span class="label">Çalışma saatleri</span>
-        <span class="val">Hafta içi, 09:00 – 18:00</span>
+        <span class="val">Pazartesi – Cumartesi, 09:00 – 18:00</span>
       </div>
       <div class="map-box">
         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2522.6610277745982!2d29.0835257!3d37.7823925!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14c73f1995f4b85f%3A0x1c6dd8c7ea7a5426!2sKorkmaz%20Hukuk%20B%C3%BCrosu!5e0!3m2!1str!2str!4v1787564640344!5m2!1str!2str" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Korkmaz Hukuk Bürosu konumu"></iframe>
@@ -1385,6 +1385,15 @@ h1,h2,h3{font-weight:500;}
 @media (max-width:860px){ .hero-grid{grid-template-columns:1fr; gap:40px;} .hero-portrait{max-width:360px;} }
 </style>
 
+<style id="logo-insa">
+  /* BK logosu yukarıdan aşağı açılır, ardından yazı belirir; yalnız ana sayfa, hareket azaltmada kapalı */
+  @media (prefers-reduced-motion:no-preference){
+    .nav .wordmark-logo{animation:bk-insa 1.2s cubic-bezier(.65,0,.35,1) both;}
+    .nav .wordmark{animation:bk-yazi .8s ease-out .75s both;}
+  }
+  @keyframes bk-insa{from{clip-path:inset(0 0 100% 0)} to{clip-path:inset(0 0 0 0)}}
+  @keyframes bk-yazi{from{color:transparent}}
+</style>
 <style id="palet">
 /* Ortak: küçük etiketler mono yerine metin yazı tipiyle; WhatsApp balonu paletten */
 .eyebrow,.stat-label,.info-row .label,.area-card .mark,.area-card .tag,.hero-portrait figcaption,.topbar a span{font-family:"Work Sans",ui-sans-serif,system-ui,sans-serif !important; letter-spacing:.01em !important;}
