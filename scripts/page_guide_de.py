@@ -145,7 +145,7 @@ PAGE = dict(
     desc='Wer darf kaufen, Sperrgebiete, Grundbuchgebühr, Ablauf, Unterlagen, Staatsbürgerschaft und Aufenthalt – und was für Inhaber der Blauen Karte (Mavi Kart) gilt.',
     ldjson=[
         {"@context": "https://schema.org", "@type": "Article", "headline": "Immobilienkauf in der Türkei als Ausländer: Rechtlicher Leitfaden",
-         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"},
+         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "url": "https://avkorkmaz.com/av-berkay-korkmaz.html", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"},
          "publisher": {"@type": "Organization", "name": "Korkmaz Hukuk Bürosu", "@id": "https://avkorkmaz.com/#buro"},
          "datePublished": REV, "dateModified": REV, "mainEntityOfPage": "https://avkorkmaz.com/" + SLUG, "inLanguage": "de"},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

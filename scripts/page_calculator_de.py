@@ -96,7 +96,7 @@ PAGE = dict(
         {"@context": "https://schema.org", "@type": "WebApplication", "name": "Kosten- und Ablaufrechner Immobilienkauf Türkei",
          "url": "https://avkorkmaz.com/" + SLUG, "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "de",
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"}},
+         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "url": "https://avkorkmaz.com/av-berkay-korkmaz.html", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://avkorkmaz.com/anwalt-denizli-tuerkei.html"},
             {"@type": "ListItem", "position": 2, "name": "Kostenrechner Immobilienkauf", "item": "https://avkorkmaz.com/" + SLUG}]}],

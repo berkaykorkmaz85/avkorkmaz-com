@@ -94,7 +94,7 @@ PAGE = dict(
         {"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор расходов на покупку недвижимости в Турции",
          "url": "https://avkorkmaz.com/" + SLUG, "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ru",
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"}},
+         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "url": "https://avkorkmaz.com/av-berkay-korkmaz.html", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://avkorkmaz.com/ru/advokat-v-turtsii.html"},
             {"@type": "ListItem", "position": 2, "name": "Калькулятор расходов", "item": "https://avkorkmaz.com/" + SLUG}]}],

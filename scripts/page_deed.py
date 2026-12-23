@@ -16,7 +16,7 @@ def faq_html(faq):
 def ldjson(lang, h1, desc, faq, home_name, home_url, crumb, url, date=DATE):
     return [
         {"@context": "https://schema.org", "@type": "Article", "headline": h1, "description": desc, "inLanguage": lang,
-         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"},
+         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "url": "https://avkorkmaz.com/av-berkay-korkmaz.html", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"},
          "publisher": {"@type": "Attorney", "name": "Korkmaz Hukuk Bürosu", "url": "https://avkorkmaz.com/", "@id": "https://avkorkmaz.com/#buro"},
          "datePublished": date, "dateModified": date, "mainEntityOfPage": url},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

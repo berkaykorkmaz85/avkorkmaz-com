@@ -136,7 +136,7 @@ PAGE = dict(
     desc='Кто может купить, закрытые зоны, пошлина и сборы, этапы переоформления, документы, а также условия гражданства и ВНЖ при покупке недвижимости в Турции.',
     ldjson=[
         {"@context": "https://schema.org", "@type": "Article", "headline": "Покупка недвижимости в Турции иностранцем: полное юридическое руководство",
-         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"},
+         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "url": "https://avkorkmaz.com/av-berkay-korkmaz.html", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"},
          "publisher": {"@type": "Organization", "name": "Korkmaz Hukuk Bürosu", "@id": "https://avkorkmaz.com/#buro"},
          "datePublished": REV, "dateModified": REV, "mainEntityOfPage": "https://avkorkmaz.com/" + SLUG, "inLanguage": "ru"},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

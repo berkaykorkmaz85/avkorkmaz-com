@@ -138,7 +138,7 @@ PAGE = dict(
     desc='من يحق له الشراء، المناطق المحظورة، رسوم الطابو، خطوات نقل الملكية، المستندات، وشروط الجنسية والإقامة عند شراء عقار في تركيا.',
     ldjson=[
         {"@context": "https://schema.org", "@type": "Article", "headline": "شراء العقار في تركيا للأجانب: دليل قانوني شامل",
-         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"},
+         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "url": "https://avkorkmaz.com/av-berkay-korkmaz.html", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"},
          "publisher": {"@type": "Organization", "name": "Korkmaz Hukuk Bürosu", "@id": "https://avkorkmaz.com/#buro"},
          "datePublished": REV, "dateModified": REV, "mainEntityOfPage": "https://avkorkmaz.com/" + SLUG, "inLanguage": "ar"},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

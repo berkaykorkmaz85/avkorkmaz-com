@@ -144,7 +144,7 @@ PAGE = dict(
     desc='Who can buy, restricted areas, title deed fees, the transfer process, documents, and the rules for citizenship and residence permits when buying in Turkey.',
     ldjson=[
         {"@context": "https://schema.org", "@type": "Article", "headline": "Buying Property in Turkey as a Foreigner: Complete Legal Guide",
-         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"},
+         "author": {"@type": "Person", "name": "Av. Berkay Korkmaz", "url": "https://avkorkmaz.com/av-berkay-korkmaz.html", "@id": "https://avkorkmaz.com/av-berkay-korkmaz.html#person"},
          "publisher": {"@type": "Organization", "name": "Korkmaz Hukuk Bürosu", "@id": "https://avkorkmaz.com/#buro"},
          "datePublished": REV, "dateModified": REV, "mainEntityOfPage": "https://avkorkmaz.com/" + SLUG, "inLanguage": "en"},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
