@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr" data-theme="light">
+<html lang="tr">
 <head>
 <meta charset="UTF-8">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -8,89 +8,27 @@
 <title>Sayfa Bulunamadı (404) | Korkmaz Hukuk Bürosu — Denizli</title>
 <meta name="robots" content="noindex, follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preload" href="/fonts/Newsreader-latin-f0c28d.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/WorkSans-latin-d745e1.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/fonts/fonts.css">
-<style>
-  :root{
-    --ink:#182430; --paper:#EDE8DD; --paper-high:#F8F5EE; --paper-line:#DAD3C3;
-    --bronze:#9C6B2E; --bronze-deep:#7A5322; --text:#22303e; --text-muted:#5a6472;
-    --text-on-ink:#EDE8DD;
-  }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --ink:#0f171f; --paper:#141b23; --paper-high:#1a232c; --paper-line:#2c3946;
-      --bronze:#c9975a; --bronze-deep:#e0b17c; --text:#e7e2d6; --text-muted:#9aa5b1; --text-on-ink:#e7e2d6;
-    }
-  }
-  *{box-sizing:border-box;}
-  body{margin:0; background:var(--paper); color:var(--text); font-family:"Work Sans", ui-sans-serif, system-ui, sans-serif; line-height:1.6; min-height:100vh; display:flex; flex-direction:column;}
-  a{color:inherit;}
-  .wrap{max-width:640px; margin:0 auto; padding:28px;}
-  header{border-bottom:1px solid var(--paper-line);}
-  .nav{max-width:1120px; margin:0 auto; padding:16px 28px; display:flex; align-items:center;}
-  .wordmark{font-family:"Newsreader", serif; font-weight:600; font-size:19px; text-decoration:none; display:inline-flex; align-items:center; gap:10px;}
-  .wordmark span{color:var(--bronze-deep);}
-  .wordmark-logo{height:30px; width:auto;}
-  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .wordmark-logo{filter:invert(1);} }
-  main{flex:1; display:flex; align-items:center; justify-content:center; text-align:center;}
-  .code{font-family:"Newsreader",serif; font-size:96px; font-weight:700; color:var(--bronze); line-height:1; margin:0;}
-  h1{font-family:"Newsreader",serif; font-weight:600; font-size:28px; margin:12px 0 10px; color:var(--text);}
-  p{color:var(--text-muted); font-size:16px; margin:0 0 26px;}
-  .actions{display:flex; gap:12px; justify-content:center; flex-wrap:wrap;}
-  .btn{display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:14.5px; padding:12px 22px; border-radius:2px; text-decoration:none; border:1px solid var(--paper-line);}
-  .btn-primary{background:var(--bronze); color:var(--ink); border-color:transparent;}
-  .btn-primary:hover{background:var(--bronze-deep);}
-  .btn-ghost:hover{border-color:var(--bronze);}
-  footer{border-top:1px solid var(--paper-line); text-align:center; padding:20px; font-size:13px; color:var(--text-muted);}
-
-  /* Erisilebilirlik (WCAG AA): buton ve tablo basligi kontrasti */
-  :root{--btn:#BD8A45; --btn-h:#C9975A;}
-  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){--btn:#c9975a; --btn-h:#e0b17c;} }
-  :root[data-theme="dark"]{--btn:#c9975a; --btn-h:#e0b17c;}
-  .btn-primary, .hero .btn-primary, .side-rail .cta-box a.btn, #cookieAccept, .nl-row button{background:var(--btn); color:var(--ink);}
-  .btn-primary:hover, .hero .btn-primary:hover, .side-rail .cta-box a.btn:hover, #cookieAccept:hover, .nl-row button:hover{background:var(--btn-h);}
-  .art-more button:hover{background:var(--btn); color:var(--ink);}
-  table.data th{background:var(--btn); color:var(--ink);}
-</style>
-<style id="hdr-fix">
-  /* toc-center */ .prose h2[id], .prose h3[id]{scroll-margin-top:35vh !important;}
-  .langbar div.lb-inner{justify-content:space-between; align-items:center;} .langbar .lb-inner .lang-sw{margin-left:auto; margin-right:0;}
-  .lb-contact{display:flex; gap:20px;}
-  .lb-contact a{display:inline-flex; align-items:center; gap:6px; font-size:12.5px; color:var(--text-on-ink-muted,#c9c3b8); text-decoration:none;}
-  .lb-contact a:hover{color:var(--bronze,#b08d57);}
-  .lb-contact svg{width:14px; height:14px; flex:none;}
-  @media(max-width:520px){ .lb-contact a span{display:none;} .lb-contact svg{width:16px;height:16px;} }
-
-  @media (min-width:861px){ .nav .wordmark{margin-right:32px;} .navlinks{margin-left:auto;} .nav > .btn-primary{margin-left:28px;} }
-  .langbar{background:var(--ink); border-bottom:1px solid rgba(255,255,255,.07);}
-  .langbar .lb-inner{max-width:1200px; margin:0 auto; padding:5px 24px; display:flex; justify-content:flex-end;}
-  .lang-sw{display:flex; gap:2px; font-size:12px; letter-spacing:.06em;}
-  .lang-sw a{padding:2px 7px; border-radius:2px; color:var(--text-on-ink-muted); text-decoration:none;}
-  .lang-sw a:hover{color:var(--bronze);}
-  .lang-sw a[aria-current="page"]{color:var(--ink); background:var(--bronze); font-weight:600;}
-</style>
-<link rel="stylesheet" href="/tasarim.css">
+<meta name="theme-color" content="#232A45">
+<link rel="preload" href="/fonts/Brygada1918-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/AlbertSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/korkmaz.css">
 </head>
 <body>
-<header>
-  <div class="langbar"><div class="lb-inner"><div class="lb-contact"><a href="tel:+905071945550" aria-label="Telefonla ara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>+90 507 194 55 50</span></a><a href="https://wa.me/905071945550" target="_blank" rel="noopener" aria-label="WhatsApp'tan yaz"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04.5C5.77.5.66 5.6.66 11.87c0 2.09.55 4.13 1.59 5.93L.56 23.5l5.85-1.54a11.34 11.34 0 0 0 5.62 1.44c6.27 0 11.38-5.1 11.38-11.37C23.41 5.6 18.3.5 12.04.5zm5.43 13.88c-.29-.15-1.7-.84-1.96-.93-.26-.1-.45-.15-.64.14-.19.29-.74.93-.9 1.12-.17.19-.33.21-.62.07-.29-.15-1.22-.45-2.32-1.43-.86-.76-1.44-1.71-1.6-2-.17-.29-.02-.44.13-.59.13-.13.29-.33.43-.5.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.07-.15-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49l-.55-.01c-.19 0-.5.07-.76.36-.26.29-1 .98-1 2.38 0 1.4 1.02 2.76 1.17 2.95.14.19 2.01 3.08 4.88 4.32 2.87 1.24 2.87.83 3.39.78.55-.08 1.7-.69 1.94-1.36.24-.67.24-1.24.17-1.36-.07-.12-.26-.19-.55-.34z"/></svg><span>WhatsApp</span></a></div><nav class="lang-sw" aria-label="Dil seçimi"><a href="/" aria-current="page" lang="tr">TR</a><a href="/english-speaking-lawyer-denizli.html" lang="en" hreflang="en">EN</a><a href="/anwalt-denizli-tuerkei.html" lang="de" hreflang="de">DE</a><a href="/ar/muhami-fi-turkiya.html" lang="ar" hreflang="ar">AR</a><a href="/ru/advokat-v-turtsii.html" lang="ru" hreflang="ru">RU</a><a href="/fr/avocat-denizli-turquie.html" lang="fr" hreflang="fr">FR</a></nav></div></div>
-  <div class="nav">
-    <a class="wordmark" href="/" aria-label="Ana sayfa"><img src="/bk-logo.png" alt="Korkmaz Hukuk Bürosu amblemi" class="wordmark-logo" width="172" height="160">KORKMAZ <span>HUKUK BÜROSU</span></a>
-  </div>
-</header>
-<main>
-  <div class="wrap">
-    <p class="code">404</p>
-    <h1>Aradığınız sayfa bulunamadı</h1>
-    <p>Bağlantı taşınmış veya kaldırılmış olabilir. Aşağıdan ana sayfaya dönebilir ya da hukuki rehberlerimize göz atabilirsiniz.</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="/">Ana Sayfa</a>
-      <a class="btn btn-ghost" href="/makaleler.html">Makaleler</a>
-      <a class="btn btn-ghost" href="/#iletisim">İletişim</a>
-    </div>
-  </div>
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<header class="ust"><a class="marka" href="/"><img src="/gorseller/tasarim/bk-logo-beyaz.png" alt="" width="172" height="160">Korkmaz Hukuk Bürosu</a>
+<button class="menu-dug" type="button" aria-expanded="false" aria-controls="menu" data-kapat="Kapat">Menü</button>
+<nav class="menu" id="menu" aria-label="Ana menü"><details><summary>Çalışma alanları</summary><div><a href="/denizli-icra-avukati.html">İcra ve iflas</a><a href="/denizli-bosanma-aile-avukati.html">Aile</a><a href="/denizli-is-avukati.html">İş</a><a href="/denizli-ceza-avukati.html">Ceza</a><a href="/denizli-miras-avukati.html">Miras</a><a href="/calisma-alanlari.html">Bütün alanlar</a></div></details><a href="/av-berkay-korkmaz.html">Avukat</a><a href="/makaleler.html">Hukuk rehberi</a><a href="/hesaplama-araclari.html">Hesaplama</a><a href="/iletisim.html">İletişim</a><details class="dil"><summary aria-label="Dil: Türkçe">TR</summary><div><a href="/404.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a><a href="/english-speaking-lawyer-denizli.html" lang="en" hreflang="en">English</a><a href="/anwalt-denizli-tuerkei.html" lang="de" hreflang="de">Deutsch</a><a href="/fr/avocat-denizli-turquie.html" lang="fr" hreflang="fr">Français</a><a href="/ru/advokat-v-turtsii.html" lang="ru" hreflang="ru">Русский</a><a href="/ar/muhami-fi-turkiya.html" lang="ar" hreflang="ar">العربية</a></div></details></nav>
+<a class="tel" href="tel:+905071945550" dir="ltr">0507 194 55 50</a></header>
+<main id="icerik">
+<div class="bant koyu"><picture><source media="(max-width:820px)" srcset="/gorseller/tasarim/laodikeia-tapinak-1000.webp"><img class="foto" src="/gorseller/tasarim/laodikeia-tapinak-1920.webp" srcset="/gorseller/tasarim/laodikeia-tapinak-1000.webp 1000w, /gorseller/tasarim/laodikeia-tapinak-1920.webp 1920w" sizes="(min-width:821px) 62vw, 100vw" alt="" width="1920" height="1285" fetchpriority="high"></picture><div class="article-head"><h1>Aradığınız sayfa bulunamadı</h1><p>Bağlantı taşınmış veya kaldırılmış olabilir. Ana sayfaya dönebilir ya da hukuk rehberimize göz atabilirsiniz.</p><p class="eylem"><a class="dug acik" href="/">Ana sayfa</a><a class="met" href="/makaleler.html">Hukuk rehberi</a><a class="met" href="/iletisim.html">İletişim</a></p></div></div>
 </main>
-<footer>© 2026 Korkmaz Hukuk Bürosu — Av. Berkay Korkmaz · Denizli Barosu</footer>
+<footer class="son"><div class="alt"><div><a class="marka" href="/"><img src="/gorseller/tasarim/bk-logo-beyaz.png" alt="" width="172" height="160">Korkmaz Hukuk Bürosu</a><p>Av. Berkay Korkmaz<br>Denizli Barosu, sicil 3530</p></div>
+<div><h2>Çalışma alanları</h2><ul class="liste"><li><a href="/denizli-icra-avukati.html">İcra ve iflas</a></li><li><a href="/denizli-bosanma-aile-avukati.html">Aile</a></li><li><a href="/denizli-is-avukati.html">İş</a></li><li><a href="/denizli-ceza-avukati.html">Ceza</a></li><li><a href="/denizli-miras-avukati.html">Miras</a></li><li><a href="/calisma-alanlari.html">Bütün alanlar</a></li><li><a href="/sozlesme-hazirlama-inceleme.html">Sözleşme hazırlama</a></li><li><a href="/online-hukuki-danismanlik.html">Online danışmanlık</a></li><li><a href="/yurt-disindaki-vatandaslar-icin-hukuki-hizmet.html">Yurt dışından işlemler</a></li><li><a href="/denizli-tevkil-avukati.html">Meslektaşlara tevkil</a></li><li><a href="/denizli-ilcelerinde-avukat.html">Denizli ilçeleri</a></li></ul></div>
+<div><h2>Büro</h2><ul class="liste"><li><a href="/hakkimizda.html">Hakkımızda</a></li><li><a href="/av-berkay-korkmaz.html">Av. Berkay Korkmaz</a></li><li><a href="/makaleler.html">Hukuk rehberi</a></li><li><a href="/hukuk-bulteni.html">Hukuk bülteni</a></li><li><a href="/hesaplama-araclari.html">Hesaplama araçları</a></li><li><a href="/iletisim.html">İletişim</a></li><li><a href="https://instagram.com/korkmazhukukdenizli" rel="noopener">Instagram</a></li></ul></div>
+<div><h2>Diller</h2><ul class="liste"><li><a href="/404.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a></li><li><a href="/english-speaking-lawyer-denizli.html" lang="en" hreflang="en">English</a></li><li><a href="/anwalt-denizli-tuerkei.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="/fr/avocat-denizli-turquie.html" lang="fr" hreflang="fr">Français</a></li><li><a href="/ru/advokat-v-turtsii.html" lang="ru" hreflang="ru">Русский</a></li><li><a href="/ar/muhami-fi-turkiya.html" lang="ar" hreflang="ar">العربية</a></li></ul></div></div>
+<div class="kunye"><span class="yasal"><span>© 2026 Korkmaz Hukuk Bürosu</span><a href="/kvkk-aydinlatma-metni.html">KVKK</a><a href="/gizlilik-politikasi.html">Gizlilik</a><a href="/cerez-politikasi.html">Çerezler</a></span><span>Fotoğraflar (düzenlenerek kullanıldı): <a href="https://commons.wikimedia.org/wiki/File:Laodikeia_-_Denizli_-_panoramio_(3).jpg" rel="nofollow noopener">Haluk Comertel</a> (<a href="https://creativecommons.org/licenses/by/3.0/" rel="license nofollow noopener">CC BY 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:TR_Pamukkale_Laodicea_asv2020-02_img11.jpg" rel="nofollow noopener">A. Savin</a> (<a href="https://artlibre.org/licence/lal/en/" rel="license nofollow noopener">FAL</a>), <a href="https://commons.wikimedia.org/wiki/File:Pamukkale_sunset1.jpg" rel="nofollow noopener">Vadim Istratov</a> (<a href="https://creativecommons.org/licenses/by/2.0/" rel="license nofollow noopener">CC BY 2.0</a>)</span></div></footer>
+<div class="cubuk"><a href="tel:+905071945550">Telefonla arayın</a><a href="https://wa.me/905071945550?text=Merhaba%2C%20hukuki%20bir%20konu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." rel="noopener">WhatsApp</a></div>
+<div id="cookieBanner" hidden role="dialog" aria-label="Çerez tercihi"><p>Bu sitede, ziyaret istatistiklerini anlamak için yalnızca <strong>onayınızla</strong> Google Analytics çerezleri kullanmak istiyoruz. Tercihiniz cihazınızda saklanır, dilediğinizde değiştirebilirsiniz. <a href="/cerez-politikasi.html">Çerez Politikası</a></p><div class="cookie-actions"><button id="cookieReject" type="button">Reddet</button><button id="cookieAccept" type="button">Kabul et</button></div></div>
+<script src="/korkmaz.js" defer></script>
 </body>
 </html>
