@@ -152,7 +152,7 @@ ARTICLE = f'''
       <ul>
         <li><a href="/ru/pokupka-nedvizhimosti-v-turtsii.html">Покупка недвижимости в Турции иностранцем: руководство</a></li>
         <li><a href="/ru/kalkulyator-pokupki-nedvizhimosti.html">Калькулятор расходов и этапов покупки недвижимости</a></li>
-        <li><a href="/ru/advokat-v-turtsii.html">Русскоязычный адвокат в Турции</a></li>
+        <li><a href="/ru/advokat-v-turtsii.html">Адвокат в Турции, переписка на русском</a></li>
         <li><a href="/en/check-title-deed-before-buying-property-in-turkey.html">English: How to Check a Title Deed in Turkey</a></li>
       </ul>
     </div>

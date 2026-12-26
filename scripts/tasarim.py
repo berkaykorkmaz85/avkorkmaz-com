@@ -142,7 +142,7 @@ def yolu(dil, parcalar):
 
 def bas_temizle(bas):
     """<head> içinden eski stil ve betikleri çıkarır; başlık, açıklama, canonical, hreflang ve JSON-LD aynen kalır."""
-    bas = re.sub(r'<style\b.*?</style>|<link[^>]*rel="(?:stylesheet|preload)"[^>]*>|<script(?![^>]*ld\+json)[^>]*>.*?</script>|<!--.*?-->|<meta name="theme-color"[^>]*>', '', bas, flags=re.S)
+    bas = re.sub(r'<style\b.*?</style>|<link[^>]*rel="(?:stylesheet|preload|preconnect)"[^>]*>|<script(?![^>]*ld\+json)[^>]*>.*?</script>|<!--.*?-->|<meta name="theme-color"[^>]*>', '', bas, flags=re.S)
     bas = re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")https://avkorkmaz\.com/favicon-512\.png"', r'\1https://avkorkmaz.com/gorseller/tasarim/paylasim.jpg"', bas)
     if 'paylasim.jpg' in bas: bas = bas.replace('name="twitter:card" content="summary"', 'name="twitter:card" content="summary_large_image"')
     return re.sub(r'\n[ \t]*(?:\n[ \t]*)+', '\n', bas).strip() + '\n'

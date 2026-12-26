@@ -76,7 +76,7 @@ ARTICLE = r'''  <div class="wrap article-head">
       <h2>Читайте также</h2>
       <ul>
         <li><a href="/ru/pokupka-nedvizhimosti-v-turtsii.html">Покупка недвижимости в Турции иностранцем: юридическое руководство</a></li>
-        <li><a href="/ru/advokat-v-turtsii.html">Русскоязычный адвокат в Турции</a></li>
+        <li><a href="/ru/advokat-v-turtsii.html">Адвокат в Турции, переписка на русском</a></li>
         <li><a href="/en/property-cost-calculator.html">English: Property Cost Calculator</a></li>
       </ul>
     </div>
