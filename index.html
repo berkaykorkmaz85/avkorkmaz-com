@@ -1070,8 +1070,9 @@ el.querySelector('.fs-close').addEventListener('click',function(){el.hidden=true
           <label for="mesaj">Kısaca konunuz</label>
           <textarea id="mesaj" name="mesaj" placeholder="Talebinizi kısaca özetleyin"></textarea>
         </div>
+        <p style="margin:0 0 16px; font-size:13.5px; line-height:1.6; color:var(--text-muted);">Bilgilerinizi yalnızca talebinizi yanıtlamak için kullanırız. Ayrıntılar <a href="kvkk-aydinlatma-metni.html" style="text-decoration:underline; text-underline-offset:2px;">KVKK Aydınlatma Metni</a>'nde. Lütfen bu formda belge veya hassas bilgi paylaşmayın.</p>
         <button class="btn btn-primary" type="submit">Talebi gönder</button>
-        <p id="formStatus" style="margin-top:14px; font-size:14px; display:none;"></p>
+        <p id="formStatus" role="status" style="margin-top:14px; font-size:14px; display:none;"></p>
       </form>
     </div>
     <div class="contact-info">
@@ -1160,20 +1161,25 @@ el.querySelector('.fs-close').addEventListener('click',function(){el.hidden=true
         subjectAlani.value = adDeger ? ('Yeni İletişim Talebi — ' + adDeger) : 'Yeni İletişim Talebi';
       }
       var data = new FormData(form);
+      var dugme = form.querySelector('[type="submit"]');
+      dugme.disabled = true;
       fetch('/', {
         method: 'POST',
         headers: {'Content-Type': 'application/x-www-form-urlencoded'},
         body: new URLSearchParams(data).toString()
-      }).then(function(){
+      }).then(function(yanit){
+        // Sunucu hata döndürürse (404, 500...) başarı mesajı gösterme
+        if(!yanit.ok) throw new Error('HTTP ' + yanit.status);
         status.style.display = 'block';
         status.style.color = 'var(--bronze-deep)';
         status.textContent = 'Teşekkürler, talebiniz iletildi. En kısa sürede size dönüş yapacağız.';
         form.reset();
+        if(typeof window.gtag === 'function') window.gtag('event','danisma_formu_gonderildi',{form:'iletisim'});
       }).catch(function(){
         status.style.display = 'block';
         status.style.color = '#b3423d';
-        status.textContent = 'Bir sorun oluştu, lütfen doğrudan info@avkorkmaz.com adresine yazın.';
-      });
+        status.innerHTML = 'Talebiniz iletilemedi. Yazdıklarınız silinmedi; tekrar deneyebilir, <a href="tel:+905071945550" style="text-decoration:underline">+90 507 194 55 50</a> numarasını arayabilir veya <a href="mailto:info@avkorkmaz.com" style="text-decoration:underline">info@avkorkmaz.com</a> adresine yazabilirsiniz.';
+      }).then(function(){ dugme.disabled = false; });
     });
   })();
 </script>

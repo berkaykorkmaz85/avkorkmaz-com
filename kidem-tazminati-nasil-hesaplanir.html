@@ -337,7 +337,12 @@
 (function(){
   var DAMGA=0.00759;
   // Tavan, iş sözleşmesinin bittiği tarihteki tutardır
-  function tavanBul(t){ if(t>='2026-07-01') return {v:73729.87,ad:'Temmuz–Aralık 2026'}; if(t>='2026-01-01') return {v:64948.77,ad:'Ocak–Haziran 2026'}; return null; }
+  // Yeni dönem açıklanınca listeye bir satır eklemek yeterlidir (Ocak ve Temmuz)
+  var TAVANLAR=[
+    {bas:'2026-01-01',son:'2026-06-30',v:64948.77,ad:'Ocak–Haziran 2026'},
+    {bas:'2026-07-01',son:'2026-12-31',v:73729.87,ad:'Temmuz–Aralık 2026'}
+  ];
+  function tavanBul(t){ return TAVANLAR.filter(function(d){return t>=d.bas && t<=d.son;})[0] || null; }
   function tl(x){return x.toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})+' TL';}
   var btn=document.getElementById('kt-hesapla');
   if(!btn) return;
@@ -352,8 +357,13 @@
     if(gun<=0){ box.innerHTML='<p class="kt-warn">Ayrılma tarihi, başlama tarihinden sonra olmalı.</p>'; return; }
     var yil=gun/365;
     var giydirilmis=brut+ek;
-    var tv=tavanBul(s);
-    if(!tv){ box.innerHTML='<p class="kt-warn">Araç yalnızca 2026 yılında sona eren iş sözleşmeleri için tavanı uygular. Daha önceki bir ayrılma tarihi için o dönemin tavanı geçerlidir; hesap için bizimle iletişime geçebilirsiniz.</p>'; return; }
+    var tv=tavanBul(s), sonTavan=TAVANLAR[TAVANLAR.length-1], donemNot='';
+    if(!tv && s>sonTavan.son){
+      if(giydirilmis>sonTavan.v){ box.innerHTML='<p class="kt-warn">Seçtiğiniz ayrılma tarihinin kıdem tavanı bu araca henüz girilmedi. Ücretiniz bilinen son tavanı ('+tl(sonTavan.v)+', '+sonTavan.ad+') aştığı için doğru bir tutar gösteremiyoruz; güncel tavanla hesap için bizimle iletişime geçebilirsiniz.</p>'; return; }
+      tv=sonTavan;
+      donemNot='<p class="kt-warn">Seçtiğiniz ayrılma tarihinin kıdem tavanı bu araca henüz girilmedi. Ücretiniz bilinen son tavanın altında kaldığı için hesap kendi ücretiniz üzerinden yapıldı.</p>';
+    }
+    if(!tv){ box.innerHTML='<p class="kt-warn">Araçta 2026 öncesi dönemlerin tavanı yoktur. Daha önceki bir ayrılma tarihi için o dönemin tavanı geçerlidir; hesap için bizimle iletişime geçebilirsiniz.</p>'; return; }
     var TAVAN=tv.v;
     var esas=Math.min(giydirilmis,TAVAN);
     var brutKidem=esas*yil;
@@ -362,7 +372,7 @@
     var yilTam=Math.floor(gun/365), kalanGun=gun-yilTam*365;
     var uyari = gun<365 ? '<p class="kt-warn">Çalışma süresi 1 yıldan az görünüyor; kural olarak kıdem tazminatı için en az 1 yıl gerekir. Aşağıdaki tutar yalnızca bilgi amaçlıdır.</p>' : '';
     var tavanNot = giydirilmis>TAVAN ? '<p class="kt-warn">Giydirilmiş ücretiniz ('+tl(giydirilmis)+') '+tv.ad+' tavanını aştığı için hesap, tavan tutarı ('+tl(TAVAN)+') üzerinden yapıldı.</p>' : '';
-    box.innerHTML = uyari + tavanNot +
+    box.innerHTML = uyari + donemNot + tavanNot +
       '<table class="kt-tbl">'+
       '<tr><td>Toplam çalışma süresi</td><td>'+yilTam+' yıl '+kalanGun+' gün ('+gun+' gün)</td></tr>'+
       '<tr><td>Giydirilmiş aylık ücret</td><td>'+tl(giydirilmis)+'</td></tr>'+
