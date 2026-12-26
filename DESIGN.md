@@ -46,13 +46,13 @@ Krem zemin, bronz, altın ve yeşil kullanılmaz.
 - SSS: `<div class="sss"><details><summary>Soru</summary><div><p>Cevap</p></div></details></div>`. Aynı sorular FAQPage JSON-LD'de birebir bulunur.
 - Tablo `<div class="tablo">` içine konur. Hazır bileşenler: `.dogrudan-cevap`, `.callout`, `.callout.warn`, `.checklist`, `.dilekce`, `.dipnot`, `.refs`, `.cta`, `.related`, `.kt-calc`, `.calc`.
 - Başlık en fazla 65, açıklama en fazla 160 karakter.
-- Yeni yazı `makaleler.html` içinde konusunun altına ve ana sayfadaki konu listesine eklenir.
+- Yeni yazı yayınlanınca `makaleler.html` ve ana sayfada konusunun altına kendiliğinden eklenir. Konu, sayfa başındaki konum satırından, yoksa dosya adından bulunur. Başka yere koymak için listeye elle ekleyin; elle eklenene dokunulmaz.
 
 ## Dil geçişleri
 
 - Dil menüsü sayfayı çevirmez: aynı yazı o dilde varsa ona, yoksa o dilde yayınlanmış yazıların listesine götürür.
 - Eşleşmenin kaynağı `<head>` içindeki `hreflang` satırlarıdır; iki sayfa da birbirini göstermelidir.
-- Yabancı dilde sayfa eklenince veya silinince `python scripts/diller.py` çalıştırılır; menüleri, listeleri ve "şu dillerde de var" satırlarını yeniler.
+- Listeler, menüler ve "şu dillerde de var" satırları her yayında kendiliğinden yenilenir (`scripts/yenile.py`, Netlify çalıştırır). Elle bir şey yapmak gerekmez.
 
 ## İletişim formu
 

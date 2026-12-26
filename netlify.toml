@@ -1,3 +1,7 @@
+# Her yayında yazı listeleri ve dil geçişleri yenilenir; hata olursa site mevcut haliyle yayınlanır.
+[build]
+  command = "python3 scripts/yenile.py || echo 'Listeler yenilenemedi, site mevcut haliyle yayınlanıyor'"
+
 [build.processing.html]
   pretty_urls = false
 
