@@ -90,11 +90,21 @@ def wa(metin): return 'https://wa.me/905071945550?text=' + quote(metin)
 def liste(o, ek=''): return '<ul class="liste">' + ''.join(f'<li>{A(u, t, ek)}</li>' for u, t in o) + '</ul>'
 MARKA = '<img src="/gorseller/tasarim/bk-logo-beyaz.png" alt="" width="172" height="160">Korkmaz Hukuk Bürosu'
 
+# Yazı olmayan sayfalar: dil menüsü bunlardan karşılama sayfasının başına gider.
+BURO = {'index.html', 'hakkimizda.html', 'av-berkay-korkmaz.html', 'iletisim.html', '404.html', 'en/privacy-notice.html', 'en/thank-you.html'}
+BASKA = {'tr': 'Bu sayfa şu dillerde de var:', 'en': 'Also available in:', 'de': 'Auch verfügbar in:', 'fr': 'Aussi disponible :', 'ru': 'Также на других языках:', 'ar': 'متاح أيضًا باللغات:'}
+def baska(bas, dil, ad):
+    """Yazının öteki dillerdeki karşılıklarına giden satır; karşılığı yoksa boş."""
+    h = dict(re.findall(r'<link rel="alternate" hreflang="(\w\w)" href="https://avkorkmaz\.com([^"]*)"', bas))
+    o = [A(h[k], t, f' lang="{k}" hreflang="{k}"') for k, t, _ in DIL if k != dil and k in h]
+    return f'<p class="baska"><span>{BASKA[dil]}</span> {" ".join(o)}</p>' if o and '/' + ad not in KARSILAMA.values() else ''
+
 def esler(bas, dil, ad):
-    """Dil menüsü: sayfanın hreflang karşılığı varsa ona, yoksa o dilin karşılama sayfasına gider."""
+    """Dil menüsü: aynı yazı o dilde varsa ona, yoksa o dilde yayınlanmış yazıların listesine gider."""
     h = dict(re.findall(r'hreflang="(\w\w)" href="https://avkorkmaz\.com([^"]*)"', bas))
     h[dil] = '/' if ad == 'index.html' else '/' + ad
-    return [(h.get(k, u), t, f' lang="{k}" hreflang="{k}"' + (' aria-current="page"' if k == dil else '')) for k, t, u in DIL]
+    liste_ = lambda k, u: u if ad in BURO else '/makaleler.html' if k == 'tr' else u + '#yazilar'
+    return [(h.get(k) or liste_(k, u), t, f' lang="{k}" hreflang="{k}"' + (' aria-current="page"' if k == dil else '')) for k, t, u in DIL]
 
 def ust(dil, diller, ilet_href='#iletisim'):
     d = L[dil]
@@ -229,7 +239,7 @@ def sayfa(ad, dil, bas, makale, yol=(), foto='tapinak', konu=None, mesaj=None, r
     if not yan and ilet_var and not ilet_once:
         yan = f'<aside class="side-rail"><div class="box cta-box"><h2 class="rail-h">{d["anlat"]}</h2>{tel(dil, "no")}<a class="dug" href="#iletisim">{d["iletisim"]}</a></div></aside>'
     il = ilet(dil, konu or baslik, mesaj, ilet_baslik, form) if ilet_var else ''
-    bant = f'''<div class="bant koyu{' kisi' if bant_ek else ''}">{bant_ek or resim(foto)}<div class="article-head">{yolu(dil, yol)}{kafa}</div></div>'''
+    bant = f'''<div class="bant koyu{' kisi' if bant_ek else ''}">{bant_ek or resim(foto)}<div class="article-head">{yolu(dil, yol)}{kafa}{baska(bas, dil, ad)}</div></div>'''
     duzen = f'''<div class="sayfa{'' if ray else ' tek'}">{baglar(ray, ilet_var)}<article>{metin.strip()}</article>{baglar(yan, ilet_var)}</div>'''
     icerik = '\n'.join(x for x in ([bant, il, duzen] if ilet_once else [bant, duzen, il]) if x)
     return belge(ad, dil, bas, icerik, mesaj, '#iletisim' if ilet_var else '/iletisim.html', betik)

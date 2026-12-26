@@ -104,10 +104,11 @@
   if(q){
     var kucuk=function(x){return x.toLocaleLowerCase('tr').replace(/\s+/g,' ').trim()};
     var ES={haciz:['hacz'],haczi:['haciz','hacz'],bosanma:['boşanma'],veraset:['miras'],miras:['veraset'],kira:['kiracı'],isci:['işçi'],isveren:['işveren'],fesih:['feshi'],itiraz:['itirazı'],kidem:['kıdem'],icra:['icra']};
-    var I=[].slice.call(d.querySelectorAll('.kume li')).map(function(l){return{l:l,t:kucuk(l.textContent+' '+l.closest('.kume').firstChild.textContent+' '+l.querySelector('a').getAttribute('href'))}});
+    var I=[].slice.call(d.querySelectorAll('.kume li')).map(function(l){return{l:l,t:kucuk(l.textContent+' '+l.closest('.kume').firstChild.textContent+' '+(l.closest('.dilde')?l.closest('.dilde').dataset.ad:'')+' '+l.querySelector('a').getAttribute('href'))}});
     q.addEventListener('input',function(){
       var K=kucuk(q.value).split(' ').filter(Boolean),n=0;
       I.forEach(function(x){var v=K.every(function(w){return[w].concat(ES[w]||[]).some(function(y){return x.t.indexOf(y)>-1})});x.l.hidden=!v;if(v)n++});
+      d.querySelectorAll('.dilde').forEach(function(k){k.hidden=!k.querySelector('li:not([hidden])')});
       d.querySelectorAll('.kume').forEach(function(k){k.hidden=!k.querySelector('li:not([hidden])')});
       d.getElementById('araSonuc').textContent=K.length?n+' yazı bulundu':'';
       d.getElementById('araBos').hidden=n>0;

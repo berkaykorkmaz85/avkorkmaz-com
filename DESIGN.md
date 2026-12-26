@@ -48,6 +48,12 @@ Krem zemin, bronz, altın ve yeşil kullanılmaz.
 - Başlık en fazla 65, açıklama en fazla 160 karakter.
 - Yeni yazı `makaleler.html` içinde konusunun altına ve ana sayfadaki konu listesine eklenir.
 
+## Dil geçişleri
+
+- Dil menüsü sayfayı çevirmez: aynı yazı o dilde varsa ona, yoksa o dilde yayınlanmış yazıların listesine götürür.
+- Eşleşmenin kaynağı `<head>` içindeki `hreflang` satırlarıdır; iki sayfa da birbirini göstermelidir.
+- Yabancı dilde sayfa eklenince veya silinince `python scripts/diller.py` çalıştırılır; menüleri, listeleri ve "şu dillerde de var" satırlarını yeniler.
+
 ## İletişim formu
 
 Bütün sayfalarda aynı Netlify formudur (`name="iletisim"`). Alan adları (`subject`, `ilgili_alan`, `ad`, `telefon`, `mesaj`) her dilde aynı kalır; `ilgili_alan` ziyaretçinin hangi sayfadan yazdığını gösterir.
