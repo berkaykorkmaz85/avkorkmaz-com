@@ -151,6 +151,7 @@ label{font-weight:600;font-size:15.5px}
 .prose h3{font-size:25px;line-height:1.28;margin-top:36px}
 .prose h3+*{margin-top:10px}
 .prose a:not(.dug){color:var(--mavi)}.prose a:not(.dug):hover{color:var(--gece);text-decoration-thickness:2px}
+.prose p,.prose li{text-align:justify;hyphens:auto}.prose td p,.prose .dilekce p,.prose .toc li,.prose .icin li{text-align:start;hyphens:manual}
 .prose ul,.prose ol{padding-inline-start:22px}.prose li+li{margin-top:9px}.prose li::marker{color:var(--mavi)}
 .makale-gorsel{margin:0}.makale-gorsel img{width:100%;aspect-ratio:3/2;object-fit:cover}
 .icin summary{cursor:pointer;font-weight:600;padding:15px 18px;background:var(--mermer)}

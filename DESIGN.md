@@ -29,7 +29,7 @@ Krem zemin, bronz, altın ve yeşil kullanılmaz.
 
 - Başlıklar **Brygada 1918**, 400 ağırlık. Gövde **Albert Sans**. İkisi de `/fonts/` içinden gelir, Google'a istek gitmez.
 - Albert Sans'ta Kiril ve Arap harfleri yoktur. Rusça gövde ve Arapça sayfalar sistem yazı tipine düşer.
-- Makale metni 18px, satır en fazla 720px.
+- Makale metni 18px, satır en fazla 720px, paragraflar ve maddeler iki yana yaslı (Berkay isteği, 27 Ara 2026).
 - Başlıklar cümle düzenindedir. BÜYÜK HARFLİ etiket, başlık üstü küçük etiket ve orta noktayla ayrılmış bilgi satırı yoktur.
 
 ## Düzen
