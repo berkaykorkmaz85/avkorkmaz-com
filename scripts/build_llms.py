@@ -15,7 +15,7 @@ G=[('Büro ve avukat',['','hakkimizda.html','av-berkay-korkmaz.html','iletisim.h
  ('Aile hukuku',['bosanma-davasi-nedir.html','bosanmada-mal-paylasimi.html','bosanmada-velayet.html','bosanmada-ziynet-altin-iadesi.html','nafaka-turleri-ve-hesabi.html','nafaka-odenmiyor-icra-ile-tahsil.html','tanima-ve-tenfiz-davasi.html','yurt-disinda-yasayan-turkiyede-bosanma.html']),
  ('Ceza hukuku',['hakaret-sucu-ve-cezasi.html','supheli-sanik-haklari-ifade-verme.html','uzlasma-nedir-hangi-suclarda.html','adli-kontrol-ve-tutukluluk.html']),
  ('Kira, tüketici ve borçlar',['kira-artis-orani-tufe.html','depozito-iade-edilmiyor-ne-yapmaliyim.html','tahliye-taahhutnamesi-gecerli-mi.html','ihtarname-nasil-cekilir-ornek.html','senetsiz-verilen-borc-geri-alinir-mi.html','kefil-sorumlulugu-borclu-odemiyor.html','zorla-imzalatilan-senet-iptal-edilir-mi.html','ikinci-el-aracta-gizli-ayip-hasar-kaydi.html','internetten-alinan-urun-iade-edilmiyor.html','yeni-dairede-gizli-ayip-muteahhit.html','trafik-cezasina-itiraz-nasil-yapilir.html','spk-fon-tasfiyesi-tera-pusula-yatirimci-haklari.html']),
- ('Miras',['yurt-disinda-yasarken-turkiyedeki-miras.html','yurt-disindan-mirasin-reddi.html']),
+ ('Miras',['mirascilik-belgesi-veraset-ilami-nasil-alinir.html','yurt-disinda-yasarken-turkiyedeki-miras.html','yurt-disindan-mirasin-reddi.html']),
 ]
 used=set(sum([g[1] for g in G],[]))
 icra=[l for l in locs if '/' not in l and l not in used and l.endswith('.html')]
