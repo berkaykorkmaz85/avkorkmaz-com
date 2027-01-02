@@ -22,7 +22,7 @@ KARSILAMA = {k: u for k, _, u in DIL}
 
 L = {
 'tr': dict(atla='İçeriğe geç', menu='Menü', kapat='Kapat', ana='Ana menü', konular='Çalışma alanları', dil='Dil', diller='Diller', buro='Büro', konum='Konum', icindekiler='İçindekiler', iletisim='İletişim',
-  hizmet=[('/denizli-icra-avukati.html', 'İcra ve iflas'), ('/denizli-bosanma-aile-avukati.html', 'Aile'), ('/denizli-is-avukati.html', 'İş'), ('/denizli-ceza-avukati.html', 'Ceza'), ('/denizli-miras-avukati.html', 'Miras'), ('/calisma-alanlari.html', 'Bütün alanlar')],
+  hizmet=[('/denizli-icra-avukati.html', 'İcra ve iflas'), ('/denizli-bosanma-aile-avukati.html', 'Aile'), ('/denizli-is-avukati.html', 'İş'), ('/denizli-ceza-avukati.html', 'Ceza'), ('/denizli-miras-avukati.html', 'Miras'), ('/denizli-sirket-ticaret-avukati.html', 'Şirket ve ticaret'), ('/calisma-alanlari.html', 'Bütün alanlar')],
   link=[('/av-berkay-korkmaz.html', 'Avukat'), ('/makaleler.html', 'Hukuk rehberi'), ('/hesaplama-araclari.html', 'Hesaplama')],
   alt=[('/hakkimizda.html', 'Hakkımızda'), ('/av-berkay-korkmaz.html', 'Av. Berkay Korkmaz'), ('/makaleler.html', 'Hukuk rehberi'), ('/hukuk-bulteni.html', 'Hukuk bülteni'), ('/hesaplama-araclari.html', 'Hesaplama araçları'), ('/iletisim.html', 'İletişim')],
   yasal=[('/kvkk-aydinlatma-metni.html', 'KVKK'), ('/gizlilik-politikasi.html', 'Gizlilik'), ('/cerez-politikasi.html', 'Çerezler')],

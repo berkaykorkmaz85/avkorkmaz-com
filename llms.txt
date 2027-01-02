@@ -21,6 +21,7 @@
 - [Denizli İş Avukatı](https://avkorkmaz.com/denizli-is-avukati.html): Denizli'de işçi ve işverenlere kıdem, ihbar, işe iade, fazla mesai, ücret alacağı, mobbing ve iş kazası konularında destek veriyoruz.
 - [Denizli Miras Avukatı](https://avkorkmaz.com/denizli-miras-avukati.html): Denizli'de veraset ilamı, mirasın reddi, tenkis, muris muvazaası, ortaklığın giderilmesi ve vasiyetname işlerinde mirasçılara destek veriyoruz.
 - [Denizli Ceza Avukatı](https://avkorkmaz.com/denizli-ceza-avukati.html): Denizli'de soruşturma ve kovuşturmada şüpheli, sanık ve mağdurlara destek veriyoruz. İfade, uzlaşma, tutukluluk ve istinaf süreçlerini takip ediyoruz.
+- [Denizli Şirket Avukatı: Alacak, Çek, Konkordato](https://avkorkmaz.com/denizli-sirket-ticaret-avukati.html): Ticari alacakta arabuluculuk, faturaya itiraz, çek takibi, konkordato ve ortak sorumluluğunu Denizli'deki şirketler için kanun maddeleriyle anlattık.
 - [Denizli Tevkil Avukatı: Duruşma ve Keşif](https://avkorkmaz.com/denizli-tevkil-avukati.html): Meslektaşlarımız için Denizli ve ilçelerinde duruşma, keşif, icra, haciz ve dosya inceleme işlerini UYAP e-tevkil ile takip ediyoruz.
 - [Denizli İlçelerinde Avukat: Çivril, Tavas](https://avkorkmaz.com/denizli-ilcelerinde-avukat.html): Denizli'nin 19 ilçesinde dava takibi yapıyoruz. Hangi ilçede adliye olduğunu ve dosyanızın nerede görüleceğini bu sayfada anlatıyoruz.
 - [Online Hukuki Danışmanlık](https://avkorkmaz.com/online-hukuki-danismanlik.html): Şehir dışında veya yurt dışındaysanız video ya da telefonla hukuki danışmanlık alabilirsiniz. Sürecin nasıl işlediğini anlatıyoruz.
@@ -48,7 +49,7 @@
 - [Anwalt in Denizli: Korrespondenz auf Deutsch](https://avkorkmaz.com/anwalt-denizli-tuerkei.html): Anwalt in Denizli mit Korrespondenz auf Deutsch. Wir betreuen Immobilien, Erbschaft, Scheidung und Forderungen per Vollmacht, ohne Reise in die Türkei.
 - [İhtiyati Haciz Nedir? Şartları ve Teminat](https://avkorkmaz.com/ihtiyati-haciz-nedir.html): İhtiyati haciz alacağı güvenceye almak için istenir. Şartlarını, teminatı, sürelerini, itirazı ve kesin hacze dönüşmesini anlatıyoruz.
 - [Haciz Ne Zaman Gelir? Ödeme Emrinden Hacze Süreler (2026)](https://avkorkmaz.com/haciz-ne-zaman-gelir.html): Ödeme emrinden kaç gün sonra haciz gelir? Normal takip, senet, ilamlı takip ve vergi borcundaki süreleri, e-haczi ve usulsüz tebligatı anlatıyoruz.
-- [İcradan Evim Satılır mı? Meskeniyet İddiası (2026)](https://avkorkmaz.com/icradan-evim-satilir-mi-meskeniyet.html): Tek eviniz icradan satılır mı? Meskeniyet şikâyetinin 7 günlük süresi, ipotekli evde durum, bilirkişi incelemesi ve örnek dilekçe bu rehberde.
+- [İcradan Evim Satılır mı? Meskeniyet İddiası (2027)](https://avkorkmaz.com/icradan-evim-satilir-mi-meskeniyet.html): Tek eviniz icradan satılır mı? Meskeniyet şikâyetinin 7 günlük süresi, ipotekli evde durum, bilirkişi incelemesi ve örnek dilekçe bu rehberde.
 - [Miras Payı Haczedilir mi? Babadan Kalan Eve Haciz](https://avkorkmaz.com/miras-payi-haczedilir-mi.html): Borcunuz için babanızdan kalan miras payına haciz konulabilir mi? İntikal, ortaklığın giderilmesi, mirası reddin iptali, payın devri ve Yargıtay kararları.
 
 ## İş hukuku
@@ -96,7 +97,7 @@
 ## Miras
 
 - [Mirasçılık Belgesi (Veraset İlamı) Nasıl Alınır?](https://avkorkmaz.com/mirascilik-belgesi-veraset-ilami-nasil-alinir.html): Veraset ilamı noterden mi mahkemeden mi alınır? Noterin veremediği hâller, vasiyetname, alacaklı, yurt dışı, iptal davası ve Yargıtay kararlarıyla rehber.
-- [Yurt Dışında Yaşarken Türkiye'deki Miras Nasıl Alınır? (2026)](https://avkorkmaz.com/yurt-disinda-yasarken-turkiyedeki-miras.html): Yurt dışındaki mirasçı Türkiye'ye gelmeden veraset ilamı alabilir, tapuyu adına geçirebilir. Noter mi mahkeme mi, vergi süresi, satış ve örnek dilekçe.
+- [Yurt Dışında Yaşarken Türkiye'deki Miras Nasıl Alınır? (2027)](https://avkorkmaz.com/yurt-disinda-yasarken-turkiyedeki-miras.html): Yurt dışındaki mirasçı Türkiye'ye gelmeden veraset ilamı alabilir, tapuyu adına geçirebilir. Noter mi mahkeme mi, vergi süresi, satış ve örnek dilekçe.
 - [Yurt Dışından Mirasın Reddi Nasıl Yapılır? (2026)](https://avkorkmaz.com/yurt-disindan-mirasin-reddi.html): Yurt dışında yaşayan mirasçı Türkiye'ye gelmeden mirası reddedebilir. Üç aylık süre, vekaletname, Almanya'da ret, süre kaçarsa ne olur ve dilekçe içeriği.
 
 ## Other languages / Diğer diller
